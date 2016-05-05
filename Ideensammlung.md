@@ -16,6 +16,7 @@
 * [Johnny-Five (Javascript-Framework zum Ansprechen von Sensoren)](http://johnny-five.io/)
 * [Github onnlucky/balcony](https://github.com/onnlucky/balcony)
 * [NRF24L01 (MySensors) Arduino balcony garden irrigation controller](http://iot-playground.com/blog/2-uncategorised/61-nrf24l01-arduino-balcony-irrigation-controller)
+  - [Github repo](https://github.com/iot-playground/Arduino/tree/master/sensors/NRF24L01/balcony_irrigator)
 * [How To - Cheap, DIY Arduino Irrigation Controller with MySensors (Video)](https://www.youtube.com/watch?v=l4GPRTsuHkI)
 * [Gardena water timer controller using Arduino Uno](https://microcontroller-projects.com/gardena-water-timer-controller-arduino-uno/)
 * Autarker Blumenkasten
