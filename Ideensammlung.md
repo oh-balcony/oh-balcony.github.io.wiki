@@ -1,6 +1,9 @@
 ## Funktionen
 
 * Messung der Feuchtigkeit der Erde über Sensoren
+  - mögliche Sensoren:
+    * http://www.dfrobot.com/index.php?route=product/product&product_id=1385
+    * http://www.dfrobot.com/index.php?route=product/product&product_id=599
 * Behälter der Wasser enthält
   * Idee: Hochgelagert, damit keine Pumpe nötig ist.
 * Bewässern der Pflanzen
