@@ -13,3 +13,5 @@
 
 ## Links
 
+* [Johnny-Five (Javascript-Framework zum Ansprechen von Sensoren)](http://johnny-five.io/)
+* [Github onnlucky/balcony](https://github.com/onnlucky/balcony)
