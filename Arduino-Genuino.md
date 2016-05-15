@@ -8,3 +8,7 @@ A good 32 bit computational power similar to the Zero board, the usual rich set 
 [Produktlink](https://www.arduino.cc/en/Main/ArduinoMKR1000)
 
 Bausatz mit WLAN (Preis: ca. 31€ plus Steuern plus Transport)
+
+##Genuino Yún Shield
+
+https://www.arduino.cc/en/Main/ArduinoYunShield
