@@ -17,6 +17,8 @@ https://www.arduino.cc/en/Main/ArduinoYunShield
 
 Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen ansprechen. Einfache HTTP-Kommunikation, da es schon Libraries gibt.
 
+Nachteil: Over-powered (CPU, RAM, HDMI, ...). Höherer Stromverbrauch.
+
 Offene Fragen: Kompatibilität der Sensoren? Genügen IO-Pins?
 
 Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
