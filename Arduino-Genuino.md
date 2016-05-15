@@ -16,6 +16,7 @@ https://www.arduino.cc/en/Main/ArduinoYunShield
 ## Raspberry Pi 3 Modell B
 
 Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen ansprechen. Einfache HTTP-Kommunikation, da es schon Libraries gibt.
-Offen: Kompatibilität der Sensoren? Genügen IO-Pins?
+
+Offene Fragen: Kompatibilität der Sensoren? Genügen IO-Pins?
 
 Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA))
