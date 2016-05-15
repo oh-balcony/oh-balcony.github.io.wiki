@@ -1,6 +1,10 @@
 # Welcher System eignet sich am besten?
 
 ## Genuino MKR1000
+Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
+The design includes a Li-Po charging circuit that allows the Genuino MKR1000 to run on battery power or external 5V, charging the Li-Po battery while running on external power. Switching from one source to the other is done automatically.
+A good 32 bit computational power similar to the Zero board, the usual rich set of I/O interfaces, low power WiFi with a Cryptochip for secure communication, and the ease of use of the Arduino Software (IDE) for code development and programming. All these features make this board the preferred choice for the emerging IoT battery-powered projects in a compact form factor.
+
 [Produktlink](https://www.arduino.cc/en/Main/ArduinoMKR1000)
 
 Bausatz mit WLAN (Preis: ca. 31€ plus Steuern plus Transport)
