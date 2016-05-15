@@ -9,6 +9,13 @@ A good 32 bit computational power similar to the Zero board, the usual rich set 
 
 Bausatz mit WLAN (Preis: ca. 31€ plus Steuern plus Transport)
 
-##Genuino Yún Shield
+## Genuino Yún Shield
 
 https://www.arduino.cc/en/Main/ArduinoYunShield
+
+## Raspberry Pi 3 Modell B
+
+Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen ansprechen. Einfache HTTP-Kommunikation, da es schon Libraries gibt.
+Offen: Kompatibilität der Sensoren? Genügen IO-Pins?
+
+Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA))
