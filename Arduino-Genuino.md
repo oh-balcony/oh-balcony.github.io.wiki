@@ -19,4 +19,4 @@ Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Progra
 
 Offene Fragen: Kompatibilität der Sensoren? Genügen IO-Pins?
 
-Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA))
+Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
