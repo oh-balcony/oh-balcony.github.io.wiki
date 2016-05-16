@@ -30,6 +30,8 @@
 * Messung des Füllstands des Wasserbehälters
   * Sensoren:
     - https://www.adafruit.com/products/464
+  * Schwimmschalter:
+    - http://www.amazon.de/dp/B00AKW29U2
 
 ## Links
 
