@@ -28,6 +28,8 @@
   * liest Sensoren aus und leitet sie an Web-Service
   * fragt Web-Service nach Instruktionen
 * Messung des Füllstands des Wasserbehälters
+  * Sensoren:
+    - https://www.adafruit.com/products/464
 
 ## Links
 
