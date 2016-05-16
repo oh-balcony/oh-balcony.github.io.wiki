@@ -31,3 +31,4 @@
   - [Plan](https://hagen.cocoate.com/2016/01/02/arduino-basteleien-mein-plan/)
   - [Feuchtigkeit messen](https://hagen.cocoate.com/2016/01/04/arduino-basteleien/)
 * [EasyIoT Server/Cloud](http://iot-playground.com/)
+* [Raspberry Pi Irrigation Controller](http://www.instructables.com/id/Raspberry-Pi-Irrigation-Controller/)
