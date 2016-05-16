@@ -15,6 +15,8 @@
       * [Motor-Kugelhahn](http://www.amazon.de/s/?field-keywords=motor+kugelhahn) (motorized ball valve)
   * Idee: Wasser fliest durch Schlauch der kleinere Löcher hat ("Tröpfchenschlauch") in mehrere Töpfe
   * Relay zum Ansteuern von Pumpen/Ventilen: z.B. [Amazon](http://www.amazon.de/dp/B00AEIDWXK)
+  * Schläuche:
+    - [regulierbarer Schlauchverteiler](http://www.amazon.de/dp/B00839IKPC)
 * Microcontroller
   * liest Sensoren aus und leitet sie an Web-Service
   * fragt Web-Service nach Instruktionen
