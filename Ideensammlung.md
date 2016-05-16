@@ -21,7 +21,7 @@
   * Schläuche:
     - [regulierbarer Schlauchverteiler](http://www.amazon.de/dp/B00839IKPC)
     - [Gardena Micro-Drip Verteilerrohr](http://www.amazon.de/dp/B0001E3S5Y)
-    - [Gardena Micro-Drip Reihentropfer](http://www.amazon.de/dp/B0001E41GY)
+    - [Gardena Micro-Drip Reihentropfer](http://www.amazon.de/dp/B0001E41GY), bzw. [bei Hornbach](http://www.hornbach.at/shop/GARDENA-Micro-Drip-System-Reihentropfer-2-l-h/5067862/artikel.html)
     - [Gardena Micro-Drip T-Stück](http://www.amazon.de/dp/B0001E41F0)
     - [Gardena Micro-Drip Verschlussstopfen](http://www.amazon.de/dp/B0001E3S40)
 * Microcontroller
