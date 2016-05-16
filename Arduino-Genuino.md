@@ -1,4 +1,4 @@
-# Welcher System eignet sich am besten?
+# Welches System eignet sich am besten?
 
 ## Genuino MKR1000
 Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
