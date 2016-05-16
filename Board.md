@@ -26,6 +26,6 @@ Offene Fragen: Genügend IO-Pins?
 Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
 
 Nützliches Zubehör:
-* [T-Cobbler Breakout](https://www.adafruit.com/products/1754)
+* [T-Cobbler Breakout](https://www.adafruit.com/products/1754), oder [inkl. Breadboard](http://www.amazon.de/Neuftech-T-Cobbler-Raspberry-Breadboard-Steckboard/dp/B0144HFO0A/)
 * Breadboard
 * Kühlkörper, z.B. [Amazon](http://www.amazon.de/Kühlkörper-für-Raspberry-Aluminium-Performance/dp/B01CP4JRPW/)
