@@ -28,6 +28,7 @@
 
 ## Links
 
+* [Gardena Vollautomatische Blumenkastenbewässerung](http://www.gardena.com/de/bewasserung/urlaubsbewasserung/vollautomatische-blumenkastenbewasserung/) ([Anleitung](http://www.gardena.com/ddoc/GARO/GARO2012_EUde/GARO2012_EUde__01407-05.pdf))
 * [Johnny-Five (Javascript-Framework zum Ansprechen von Sensoren)](http://johnny-five.io/)
 * [Github onnlucky/balcony](https://github.com/onnlucky/balcony)
 * [NRF24L01 (MySensors) Arduino balcony garden irrigation controller](http://iot-playground.com/blog/2-uncategorised/61-nrf24l01-arduino-balcony-irrigation-controller)
