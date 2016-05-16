@@ -21,6 +21,10 @@ Nachteil: Over-powered (CPU, RAM, HDMI, ...). Höherer Stromverbrauch.
 
 Nachteil: Raspi hat keine analogen Eingänge, wir bräuchten einen Analog-Digital-Wandler, siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html).
 
-Offene Fragen: Kompatibilität der Sensoren? Genügen IO-Pins?
+Offene Fragen: Genügend IO-Pins?
 
 Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
+
+Nützliches Zubehör:
+* [T-Cobbler Breakout](https://www.adafruit.com/products/1754)
+* Breadboard
