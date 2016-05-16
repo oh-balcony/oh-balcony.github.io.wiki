@@ -5,6 +5,7 @@
     * http://www.dfrobot.com/index.php?route=product/product&product_id=1385
     * http://www.dfrobot.com/index.php?route=product/product&product_id=599
     * http://www.vegetronix.com/Products/VH400/
+    * http://www.ebay.at/itm/380862391374
 * Behälter der Wasser enthält
   * Idee: Hochgelagert, damit keine Pumpe nötig ist.
 * Bewässern der Pflanzen
