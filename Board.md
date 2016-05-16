@@ -28,3 +28,4 @@ Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smi
 Nützliches Zubehör:
 * [T-Cobbler Breakout](https://www.adafruit.com/products/1754)
 * Breadboard
+* Kühlkörper, z.B. [Amazon](http://www.amazon.de/Kühlkörper-für-Raspberry-Aluminium-Performance/dp/B01CP4JRPW/)
