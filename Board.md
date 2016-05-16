@@ -1,4 +1,4 @@
-# Welches System eignet sich am besten?
+# Welches Board eignet sich am besten?
 
 ## Genuino MKR1000
 Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
@@ -18,6 +18,8 @@ https://www.arduino.cc/en/Main/ArduinoYunShield
 Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen ansprechen. Einfache HTTP-Kommunikation, da es schon Libraries gibt.
 
 Nachteil: Over-powered (CPU, RAM, HDMI, ...). Höherer Stromverbrauch.
+
+Nachteil: Raspi hat keine analogen Eingänge, wir bräuchten einen Analog-Digital-Wandler, siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html).
 
 Offene Fragen: Kompatibilität der Sensoren? Genügen IO-Pins?
 
