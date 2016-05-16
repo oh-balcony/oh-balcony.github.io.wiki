@@ -11,7 +11,8 @@
   * Idee: Hochgelagert, damit keine Pumpe nötig ist.
 * Bewässern der Pflanzen
   * Optionen:
-    - mit Pumpe(n)
+    - mit Pumpe(n), z.B.:
+      * https://www.conrad.at/de/niedervolt-tauchpumpe-barwig-0444-600-lh-6-m-539090.html
     - mit Auslassventilen, z.B.:
       * https://www.adafruit.com/product/996
       * [Motor-Kugelhahn](http://www.amazon.de/s/?field-keywords=motor+kugelhahn) (motorized ball valve)
