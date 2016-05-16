@@ -8,7 +8,10 @@
 * Behälter der Wasser enthält
   * Idee: Hochgelagert, damit keine Pumpe nötig ist.
 * Bewässern der Pflanzen
-  * Optionen: mit Pumpe(n) / mit Auslassventilen
+  * Optionen:
+    - mit Pumpe(n)
+    - mit Auslassventilen, z.B.:
+      * https://www.adafruit.com/product/996
   * Idee: Wasser fliest durch Schlauch der kleinere Löcher hat ("Tröpfchenschlauch") in mehrere Töpfe
   * Relay zum Ansteuern von Pumpen/Ventilen: z.B. [Amazon](http://www.amazon.de/dp/B00AEIDWXK)
 * Microcontroller
