@@ -17,6 +17,9 @@
   * Relay zum Ansteuern von Pumpen/Ventilen: z.B. [Amazon](http://www.amazon.de/dp/B00AEIDWXK)
   * Schläuche:
     - [regulierbarer Schlauchverteiler](http://www.amazon.de/dp/B00839IKPC)
+    - [Gardena Micro-Drip Verteilerrohr](http://www.amazon.de/dp/B0001E3S5Y)
+    - [Gardena Micro-Drip Reihentropfer](http://www.amazon.de/dp/B0001E41GY)
+    - [Gardena Micro-Drip T-Stück](http://www.amazon.de/dp/B0001E41F0)
 * Microcontroller
   * liest Sensoren aus und leitet sie an Web-Service
   * fragt Web-Service nach Instruktionen
