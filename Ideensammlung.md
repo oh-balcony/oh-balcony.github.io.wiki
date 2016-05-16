@@ -36,6 +36,7 @@
 * [NRF24L01 (MySensors) Arduino balcony garden irrigation controller](http://iot-playground.com/blog/2-uncategorised/61-nrf24l01-arduino-balcony-irrigation-controller)
   - [Github repo](https://github.com/iot-playground/Arduino/tree/master/sensors/NRF24L01/balcony_irrigator)
 * [How To - Cheap, DIY Arduino Irrigation Controller with MySensors (Video)](https://www.youtube.com/watch?v=l4GPRTsuHkI)
+* [Raspberry pi and Arduino powered balcony garden watering system](https://www.reddit.com/r/RASPBERRY_PI_PROJECTS/duplicates/33y69w/raspberry_pi_and_arduino_powered_balcony_garden/)
 * [Gardena water timer controller using Arduino Uno](https://microcontroller-projects.com/gardena-water-timer-controller-arduino-uno/)
 * Autarker Blumenkasten
   - [Plan](https://hagen.cocoate.com/2016/01/02/arduino-basteleien-mein-plan/)
