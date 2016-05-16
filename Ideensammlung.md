@@ -32,6 +32,7 @@
     - https://www.adafruit.com/products/464
   * Schwimmschalter:
     - http://www.amazon.de/dp/B00AKW29U2
+    - https://www.conrad.at/de/schwimmerschalter-130-vac-180-vdc-1-a-1-oeffner-pic-pls-020b3-pp-ip67-1-st-506971.html
 
 ## Links
 
