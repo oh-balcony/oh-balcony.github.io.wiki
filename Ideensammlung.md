@@ -20,7 +20,7 @@
     - [Gardena Micro-Drip Verteilerrohr](http://www.amazon.de/dp/B0001E3S5Y)
     - [Gardena Micro-Drip Reihentropfer](http://www.amazon.de/dp/B0001E41GY)
     - [Gardena Micro-Drip T-Stück](http://www.amazon.de/dp/B0001E41F0)
-    - [Gardene Micro-Drip Verschlussstopfen](http://www.amazon.de/dp/B0001E3S40)
+    - [Gardena Micro-Drip Verschlussstopfen](http://www.amazon.de/dp/B0001E3S40)
 * Microcontroller
   * liest Sensoren aus und leitet sie an Web-Service
   * fragt Web-Service nach Instruktionen
