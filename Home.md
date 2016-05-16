@@ -1,2 +1,2 @@
 * [[Ideensammlung]]
-* [[Arduino/Genuino]]
+* [[Board]]
