@@ -36,7 +36,7 @@
 * Web-Service das Sensordaten verspeichert und Instruktionen liefert
   - einfaches RESTful Webservice in einem Framework unserer Wahl, z.B.
     * Java/Scala/Groovy: [Spring Boot](http://start.spring.io/), [Play](https://playframework.com/), [Spark](http://sparkjava.com/), [Ninja](http://www.ninjaframework.org/)
-    * Python: [Django](http://www.django-rest-framework.org/), [Flask](http://flask.pocoo.org/), [Falcon](http://falconframework.org/), [Bottle](http://bottlepy.org/docs/dev/index.html)
+    * Python: [Django](http://www.django-rest-framework.org/), [Flask](http://flask.pocoo.org/)/[Flask-RESTful](http://flask-restful-cn.readthedocs.io/en/latest/), [Falcon](http://falconframework.org/), [Bottle](http://bottlepy.org/docs/dev/index.html)
     * Ruby: [Sinatra](http://www.sinatrarb.com/)
     * Javascript: [Overview](http://nodeframework.com)
 * Speichern der Sensordaten
