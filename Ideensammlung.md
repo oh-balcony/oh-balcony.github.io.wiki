@@ -35,9 +35,10 @@
     - https://www.conrad.at/de/schwimmerschalter-130-vac-180-vdc-1-a-1-oeffner-pic-pls-020b3-pp-ip67-1-st-506971.html
 * Web-Service das Sensordaten verspeichert und Instruktionen liefert
   - einfaches RESTful Webservice in einem Framework unserer Wahl, z.B.
-    * [Spring Boot](http://start.spring.io/), [Play](https://playframework.com/) (Java)
-    * [Django](http://www.django-rest-framework.org/), [Flask](http://flask.pocoo.org/), [Falcon](http://falconframework.org/), [Bottle](http://bottlepy.org/docs/dev/index.html) (Python)
-    * [Sinatra](http://www.sinatrarb.com/) (Ruby)
+    * Java/Scala/Groovy: [Spring Boot](http://start.spring.io/), [Play](https://playframework.com/), [Spark](http://sparkjava.com/), [Ninja](http://www.ninjaframework.org/)
+    * Python: [Django](http://www.django-rest-framework.org/), [Flask](http://flask.pocoo.org/), [Falcon](http://falconframework.org/), [Bottle](http://bottlepy.org/docs/dev/index.html)
+    * Ruby: [Sinatra](http://www.sinatrarb.com/)
+    * Javascript: [Overview](http://nodeframework.com)
 * Speichern der Sensordaten
   - in spezialisierter Time-Series Datenbank, siehe [Ranking](http://db-engines.com/en/ranking/time+series+dbms)
   - in [Elasticsearch](https://www.elastic.co/de/products/elasticsearch)
