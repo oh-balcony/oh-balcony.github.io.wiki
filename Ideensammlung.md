@@ -33,6 +33,13 @@
   * Schwimmschalter:
     - http://www.amazon.de/dp/B00AKW29U2
     - https://www.conrad.at/de/schwimmerschalter-130-vac-180-vdc-1-a-1-oeffner-pic-pls-020b3-pp-ip67-1-st-506971.html
+* Speichern der Sensordaten
+  - in spezialisierter Time-Series Datenbank, siehe [Ranking](http://db-engines.com/en/ranking/time+series+dbms)
+  - in [Elasticsearch](https://www.elastic.co/de/products/elasticsearch)
+  - in normaler SQL-Datenbank (z.B. MySQL, Postgres)
+* Visualisierung der Sensordaten
+  - [Grafana](http://grafana.org/) (Datenquellen: Graphite, Elasticsearch, Prometheus, InfluxDB, OpenTSDB, KairosDB)
+  - [Kibana](https://www.elastic.co/de/products/kibana) mit [Timelion](https://www.elastic.co/blog/timelion-timeline) Datenquelle: Elasticsearch
 
 ## Links
 
