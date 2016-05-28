@@ -50,5 +50,5 @@ Nützliches Zubehör:
 * Arduino: https://www.arduino.cc/en/Main/ArduinoStarterKit
 * Starter Kit: https://www.cooking-hacks.com/starter-kit
 * Fritzing: http://fritzing.org/fritzing-creatorkit/
-* Lernkit+Feuchtigkeitssensor: https://www.amazon.de/Lernset-für-Arduino-Grundausstattung-Feuchtigkeitssensoren/dp/B00P0UME7M/
+* Lernkit+Feuchtigkeitssensor: https://www.amazon.de/Lernset-für-Arduino-Grundausstattung-Feuchtigkeitssensoren/dp/B00P0UME7M/ (65€)
 * Seed: http://www.amazon.com/Arduino-Sidekick-Basic-Kit-Version/dp/B007B14HM8/ (32€)
