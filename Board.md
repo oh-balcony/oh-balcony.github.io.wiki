@@ -11,7 +11,19 @@ Bausatz mit WLAN (Preis: ca. 31€ plus Steuern plus Transport)
 
 ## Genuino Yún Shield
 
-https://www.arduino.cc/en/Main/ArduinoYunShield
+https://www.arduino.cc/en/Main/ArduinoBoardYun
+
+- https://www.arduino.cc/en/Tutorial/YunSysupgrade (Webinterface, Systemupgrade)
+- https://www.arduino.cc/en/Tutorial/YunPackageManager (Package Manager)
+
+
+## Arduino Allgemein
+
+- https://store.arduino.cc/product/A000043 (GSM Shield, 70€)
+- https://store.arduino.cc/product/E000024 (+ 48 input/outputs, 20€, Texas instrument only?)
+- https://store.arduino.cc/product/E000067 (sehr günstiger Bausatz, 12 I/O, 11€)
+- https://store.arduino.cc/product/GBX00053 (günstiger Bausatz, 20 I/O, 20€)
+
 
 ## Raspberry Pi 3 Modell B
 
