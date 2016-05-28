@@ -43,3 +43,11 @@ Nützliches Zubehör:
 * [T-Cobbler Breakout](https://www.adafruit.com/products/1754), oder [inkl. Breadboard](http://www.amazon.de/Neuftech-T-Cobbler-Raspberry-Breadboard-Steckboard/dp/B0144HFO0A/)
 * Breadboard
 * Kühlkörper, z.B. [Amazon](http://www.amazon.de/Kühlkörper-für-Raspberry-Aluminium-Performance/dp/B01CP4JRPW/)
+
+## Starter Kits
+
+Arduino: https://www.arduino.cc/en/Main/ArduinoStarterKit
+Starter Kit: https://www.cooking-hacks.com/starter-kit
+Fritzing: http://fritzing.org/fritzing-creatorkit/
+Lernkit+Feuchtigkeitssensor: https://www.amazon.de/Lernset-für-Arduino-Grundausstattung-Feuchtigkeitssensoren/dp/B00P0UME7M/
+Seed: http://www.amazon.com/Arduino-Sidekick-Basic-Kit-Version/dp/B007B14HM8/
