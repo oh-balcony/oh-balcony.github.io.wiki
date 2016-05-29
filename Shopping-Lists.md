@@ -12,6 +12,7 @@
 | Soil Moisture Sensor | [Ali](http://de.aliexpress.com/item/10pcs-lot-soil-the-hygrometer-detection-module-soil-moisture-sensor-Robot-smart-car-For-UNO-R3/1966071577.html?isOrigTitle=true) | 7 | € 0,44 | - | 
 | Schwimmschalter (horizontal) | [Amazon](https://www.amazon.de/dp/B00CFPHHHM/), [Amazon](https://www.amazon.de/dp/B00AKW29U2/), [Conrad](https://www.conrad.at/de/schwimmerschalter-250-vac-100-vdc-1-a-1-schliesser-1-oeffner-gentech-lcs-01-ip65-1-st-155027.html), [Ali](http://de.aliexpress.com/item/Free-Shipping-PP-Low-Pressure-Side-Mount-Horizontal-Water-Level-Sensor-Controller-Liquid-Float-Switch-For/32624773369.html?spm=2114.010208.3.113.LXrKNL&ws_ab_test=searchweb201556_0,searchweb201602_2_10017_10021_507_10022_10020_10009_10008_10018_10019_101,searchweb201603_6&btsid=5a896c8f-41f6-482a-b37c-b7899197f25b) | 1 | € 1,34 - 11,99 | - |
 | Relay (4-fach) | [Amazon](https://www.amazon.de/dp/B00ALNJN72/), [Amazon](https://www.amazon.de/dp/B00X3VRMPY/) | 1 | € 6,99 - 7,99 | - (Prime) |
+| Raspberry Pi Netzteil (evtl. vorhanden) |  |  |  |  |
 
 ## Oliver
 
