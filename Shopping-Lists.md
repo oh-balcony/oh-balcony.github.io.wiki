@@ -6,6 +6,7 @@
 | Sandisk MicroSDHC 16GB | [Amazon](https://www.amazon.de/dp/B013UDL5V6/) | 1 | € 8,06 | - (Prime) |
 | ADC MCP3008 | [Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html) | 1 | € 3,09 | - |
 | Breadboard 830 Kontakte | [Amazon](https://www.amazon.de/dp/B00PIMRREC/) | 1 | € 6,99 | - (Prime) |
+| oder Breadboard 830 Kontakte 2er Pack | [Amazon](https://www.amazon.de/dp/B01DDDSGBK/ref=twister_B01DZ6QWLG?_encoding=UTF8&psc=1) | 1 | € 6,99 | - (Prime) |
 
 
 ## Oliver
