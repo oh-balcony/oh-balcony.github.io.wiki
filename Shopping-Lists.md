@@ -15,7 +15,7 @@
 | Raspberry Pi Netzteil (evtl. vorhanden) |  |  |  |  | - |
 | Pumpe ([Auswahl bei Conrad](https://www.conrad.at/de/tauchpumpen-o0813018.html?filterKategorie=Niedervolt-Tauchpumpe&filterF%C3%B6rderdruck+%28max.%29=1%2C5+bar~~~2+bar&sort=Price-asc&productsPerPage=96&followSearch=9887), oder Gardena) |  |  |  |  | - |
 | Pumpe Netzteil |  |  |  |  | - |
-| Schlauchadapter Pumpe/Verteilerrohr |  |  |  |  | - |
+| Schlauchadapter Pumpe/Verteilerrohr ([Amazon](https://www.amazon.de/Schlauchverbinder-Kunststoff/b/ref=bl_dp_s_web_3201562031?ie=UTF8&node=3201562031&field-lbr_brands_browse-bin=Schlauchverbinder+Kunststoff), [Amazon](https://www.amazon.de/Schlauchverbinder-Reduzierst%C3%BCck-Aquarium-Druckluft-Otto-Harvest/dp/B00F971XHI/ref=pd_sim_199_2?ie=UTF8&dpID=31JFWc88H2L&dpSrc=sims&preST=_AC_UL160_SR160%2C160_&refRID=VS71FPZWMTG0JRW6N04A)) |  |  |  |  | - |
 | Micro-Drip Verteilerrohr |  |  |  |  | - |
 | Micro-Drip Reihentropfer |  |  |  |  | - |
 | Wassertank |  |  |  |  | - |
