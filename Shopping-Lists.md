@@ -13,7 +13,7 @@
 | Schwimmschalter (horizontal) | [Amazon](https://www.amazon.de/dp/B00CFPHHHM/), [Amazon](https://www.amazon.de/dp/B00AKW29U2/), [Conrad](https://www.conrad.at/de/schwimmerschalter-250-vac-100-vdc-1-a-1-schliesser-1-oeffner-gentech-lcs-01-ip65-1-st-155027.html), [Ali](http://de.aliexpress.com/item/Free-Shipping-PP-Low-Pressure-Side-Mount-Horizontal-Water-Level-Sensor-Controller-Liquid-Float-Switch-For/32624773369.html?spm=2114.010208.3.113.LXrKNL&ws_ab_test=searchweb201556_0,searchweb201602_2_10017_10021_507_10022_10020_10009_10008_10018_10019_101,searchweb201603_6&btsid=5a896c8f-41f6-482a-b37c-b7899197f25b) | 1 | € 1,34 - 11,99 | - | - |
 | Relay (4-fach) | [Amazon](https://www.amazon.de/dp/B00X3VRMPY/) | 1 | € 7,99 | - (Prime) | - |
 | Raspberry Pi Netzteil (evtl. vorhanden) |  |  |  |  | - |
-| Pumpe |  |  |  |  | - |
+| Pumpe ([Auswahl bei Conrad](https://www.conrad.at/de/tauchpumpen-o0813018.html?filterKategorie=Niedervolt-Tauchpumpe&filterF%C3%B6rderdruck+%28max.%29=1%2C5+bar~~~2+bar&sort=Price-asc&productsPerPage=96&followSearch=9887), oder Gardena) |  |  |  |  | - |
 | Pumpe Netzteil |  |  |  |  | - |
 | Schlauchadapter Pumpe/Verteilerrohr |  |  |  |  | - |
 | Micro-Drip Verteilerrohr |  |  |  |  | - |
