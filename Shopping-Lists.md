@@ -8,6 +8,8 @@
 | Breadboard 830 Kontakte | [Amazon](https://www.amazon.de/dp/B00PIMRREC/) | 1 | € 6,99 | - (Prime) |
 | oder Breadboard 830 Kontakte 2er Pack | [Amazon](https://www.amazon.de/dp/B01DDDSGBK/ref=twister_B01DZ6QWLG?_encoding=UTF8&psc=1) | 1 | € 6,99 | - (Prime) |
 | T-Cobbler + Cable | [Amazon](https://www.amazon.de/dp/B00NWA2AS0/) | 1 | € 11,95 | - (Prime) |
+| Soil Moisture Sensor  | [Conrad](https://www.conrad.at/de/seeed-studio-feuchtigkeitssensor-sen92355p-passend-fuer-serie-c-control-duino-grove-1369548.html) | 1 | € 6,29 | - |
+| Soil Moisture Sensor | [Ali](http://de.aliexpress.com/item/10pcs-lot-soil-the-hygrometer-detection-module-soil-moisture-sensor-Robot-smart-car-For-UNO-R3/1966071577.html?isOrigTitle=true) | 7 | € 0,44 | - | 
 
 
 ## Oliver
