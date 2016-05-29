@@ -3,7 +3,7 @@
 |  Item | Seller | Amount | Price/piece | Shipping |
 |-------|--------|--------|-------------|----------|
 | Raspberry Pi 3 Model B | [Amazon](https://www.amazon.de/Raspberry-Pi-3-Model-B/dp/B01CEFWQFA/) | 1 | € 44,90 | - |
-| ADC MCP2008 | [Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html) | 1 | 3,09 | - |
+| ADC MCP2008 | [Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html) | 1 | € 3,09 | - |
 |  |  |  |  |  |
 
 ## Oliver
