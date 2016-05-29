@@ -2,7 +2,7 @@
 
 |  Item | Seller | Amount | Price/piece | Shipping | Status |
 |-------|--------|--------|-------------|----------|--------|
-| Raspberry Pi 3 Model B | [Amazon](https://www.amazon.de/Raspberry-Pi-3-Model-B/dp/B01CEFWQFA/), [Conrad](https://www.conrad.at/de/raspberry-pi-3-model-b-1-gb-ohne-betriebssystem-1419716.html) | 1 | € 44,90 - 47,99 | - |- |
+| Raspberry Pi 3 Model B | [Conrad](https://www.conrad.at/de/raspberry-pi-3-model-b-1-gb-ohne-betriebssystem-1419716.html) | 1 | € 47,99 | - |- |
 | Samsung MicroSDHC 32GB | [Amazon](https://www.amazon.de/gp/product/B00WIMC5C4/) | 1 | € 12,05 | - | BESTELLT |
 | ADC MCP3008 | [Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html) | 1 | € 3,09 | - | - |
 | Breadboard 830 Kontakte 2er Pack | [Amazon](https://www.amazon.de/dp/B01DDDSGBK/ref=twister_B01DZ6QWLG?_encoding=UTF8&psc=1) | 1 | € 6,99 | - | BESTELLT |
