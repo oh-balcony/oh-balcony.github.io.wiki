@@ -18,6 +18,7 @@
 | Schlauchadapter Pumpe/Verteilerrohr |  |  |  |  |
 | Micro-Drip Verteilerrohr |  |  |  |  |
 | Micro-Drip Reihentropfer |  |  |  |  |
+| Wassertank |  |  |  |  |
 
 ## Oliver
 
