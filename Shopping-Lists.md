@@ -15,6 +15,9 @@
 | Raspberry Pi Netzteil (evtl. vorhanden) |  |  |  |  |
 | Pumpe |  |  |  |  |
 | Pumpe Netzteil |  |  |  |  |
+| Schlauchadapter Pumpe/Verteilerrohr |  |  |  |  |
+| Micro-Drip Verteilerrohr |  |  |  |  |
+| Micro-Drip Reihentropfer |  |  |  |  |
 
 ## Oliver
 
