@@ -1,4 +1,4 @@
-Download a [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) and follow the official installation guide to copy it to an SD card.
+Download a [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) (or Raspbian Lite, which doesn't include a GUI) and follow the official installation guide to copy it to an SD card.
 
 In short (for Linux):
 
