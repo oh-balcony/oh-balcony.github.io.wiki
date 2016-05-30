@@ -42,3 +42,7 @@ Then:
 
     sudo ifdown wlan0
     sudo ifup wlan0
+
+To check if IP address has been assigned:
+
+    ifconfig wlan0
