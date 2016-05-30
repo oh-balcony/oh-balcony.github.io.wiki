@@ -37,3 +37,8 @@ Add to the bottom of the file `/etc/wpa_supplicant/wpa_supplicant.conf`:
         ssid="The_ESSID_from_earlier"
         psk="Your_wifi_password"
     }
+
+Then:
+
+    sudo ifdown wlan0
+    sudo ifup wlan0
