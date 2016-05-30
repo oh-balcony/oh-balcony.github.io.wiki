@@ -1,0 +1,11 @@
+Download a [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) and follow the official installation guide to copy it to an SD card.
+
+In short (for Linux):
+
+    sudo dd bs=4M if=raspbian-jessie.img of=/dev/mmcblk0
+
+where `/dev/mmcblk0` is the SD card and `raspbian-jessie.img` the unzipped Raspbian image.
+
+Then insert the SD card into the Raspberry Pi.
+
+Done :-)
