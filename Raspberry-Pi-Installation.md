@@ -8,4 +8,18 @@ where `/dev/mmcblk0` is the SD card and `raspbian-jessie.img` the unzipped Raspb
 
 Then insert the SD card into the Raspberry Pi.
 
-Done :-)
+## Upgrade
+
+    sudo apt-get update
+    sudo apt-get dist-upgrade
+
+## Raspberry Pi Configuration
+
+(Timezone, GPIO, Boot, ...)
+
+   sudo raspi-config
+
+## Change keyboard layout (e.g. to German)
+
+    sudo dpkg-reconfigure keyboard-configuration
+
