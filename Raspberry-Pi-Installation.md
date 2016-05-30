@@ -17,9 +17,23 @@ Then insert the SD card into the Raspberry Pi.
 
 (Timezone, GPIO, Boot, ...)
 
-   sudo raspi-config
+    sudo raspi-config
 
 ## Change keyboard layout (e.g. to German)
 
     sudo dpkg-reconfigure keyboard-configuration
 
+## Configure Wifi
+
+Follow the [instructions](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md), in short:
+
+Scan for networks:
+
+    sudo iwlist wlan0 scan
+
+Add to the bottom of the file `/etc/wpa_supplicant/wpa_supplicant.conf`:
+
+    network={
+        ssid="The_ESSID_from_earlier"
+        psk="Your_wifi_password"
+    }
