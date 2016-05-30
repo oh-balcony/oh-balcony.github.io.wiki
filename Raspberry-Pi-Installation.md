@@ -25,7 +25,7 @@ Then insert the SD card into the Raspberry Pi.
 
 ### Configure Wifi
 
-Follow the [instructions](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md), in short:
+Follow the [instructions](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md). In short:
 
 Scan for networks:
 
