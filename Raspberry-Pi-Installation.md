@@ -15,7 +15,7 @@ Then insert the SD card into the Raspberry Pi.
 
 ## Raspberry Pi Configuration
 
-(Timezone, GPIO, Boot, ...)
+(Timezone, GPIO, Boot, Change password, ...)
 
     sudo raspi-config
 
