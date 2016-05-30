@@ -8,22 +8,22 @@ where `/dev/mmcblk0` is the SD card and `raspbian-jessie.img` the unzipped Raspb
 
 Then insert the SD card into the Raspberry Pi.
 
-## Upgrade
+### Upgrade
 
     sudo aptitude update
     sudo aptitude full-upgrade
 
-## Raspberry Pi Configuration
+### Raspberry Pi Configuration
 
 (Timezone, GPIO, Boot, Change password, ...)
 
     sudo raspi-config
 
-## Change keyboard layout (e.g. to German)
+### Change keyboard layout (e.g. to German)
 
     sudo dpkg-reconfigure keyboard-configuration
 
-## Configure Wifi
+### Configure Wifi
 
 Follow the [instructions](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md), in short:
 
