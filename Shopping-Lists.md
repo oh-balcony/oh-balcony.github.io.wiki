@@ -20,6 +20,11 @@
 | Wassertank |  |  |  |  | - |
 | | | | | | |
 
+* Verteilersteckdose Outdoor, 3-fach, Kabel: mind. 370cm
+* Stromkabel, 2-polig 12V DC, mind. 10m
+* Sensorkabel, 3-polig für Conrad-Feuchtigkeits-Sensoren, 2-polig für China-Feuchtigkeitssensoren und Wasserstandssensoren, mind. 20m
+* Steckbrückendraht
+
 ## Oliver
 
 |  Item | Seller | Amount | Price/piece | Shipping | Status |
