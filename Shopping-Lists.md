@@ -33,6 +33,6 @@
 
 |  Item | Seller | Amount | Price/piece | Shipping | Status |
 |-------|--------|--------|-------------|----------|--------|
-| Breadboard 830 Kontakte | [Amazon](https://www.amazon.de/dp/B01DDDSGBK/ref=twister_B01DZ6QWLG?_encoding=UTF8&psc=1) | 1 | € 3,50 | - | bei Hermann |
-| Soil Moisture Sensor  | [Conrad](https://www.conrad.at/de/seeed-studio-feuchtigkeitssensor-sen92355p-passend-fuer-serie-c-control-duino-grove-1369548.html) | 1 | € 6,29 | - | bei Hermann |
+| Breadboard 830 Kontakte | [Amazon](https://www.amazon.de/dp/B01DDDSGBK/ref=twister_B01DZ6QWLG?_encoding=UTF8&psc=1) | 1 | € 3,50 | - | :white_check_mark: |
+| Soil Moisture Sensor  | [Conrad](https://www.conrad.at/de/seeed-studio-feuchtigkeitssensor-sen92355p-passend-fuer-serie-c-control-duino-grove-1369548.html) | 1 | € 6,29 | - | :white_check_mark: |
 | | | | | | |
