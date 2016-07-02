@@ -63,3 +63,9 @@
 * [EasyIoT Server/Cloud](http://iot-playground.com/)
 * [Raspberry Pi Irrigation Controller](http://www.instructables.com/id/Raspberry-Pi-Irrigation-Controller/)
 * [Smart Sprinkler](https://github.com/d8adrvn/smart_sprinkler/)
+* Shops für Elektronikkomponenten:
+  - [RS Components](http://at.rs-online.com/)
+  - [Neuhold Elektronik](https://www.neuhold-elektronik.at/)
+  - [Conrad](https://www.conrad.at/)
+  - [Amazon](https://www.amazon.at/)
+  - [AliExpress](http://aliexpress.com/)
