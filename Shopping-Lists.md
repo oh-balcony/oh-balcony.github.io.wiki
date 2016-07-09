@@ -44,6 +44,10 @@
 * Gardena Micro-Drip Umstecker von groß auf mehrere kleine
 * Lusterklemmen 0,75mm²; 0.14mm²
 
+* M16 umtauschen
+* Bohrer für Kabelverschraubungen
+* Schrumpfschläuche f. schwimmschalterverlängerung
+
 ## Oliver
 
 |  Item | Seller | Amount | Price/piece | Shipping | Status |
