@@ -29,6 +29,18 @@
 * (Steckbrückendraht)
 * Frage: wie komme ich von Feuchtigkeitssensor auf Sensorkabel und dann in Steckbrett?
 
+* Schlauch von Pumpe zu Basisteil, innen: 10-11mm
+* Gardena-Schlauch-Adapter
+* Conrad: Teile abholen
+* Lösung Kabelverlängerung Schwimmschalter (2 Pole)
+* Lösung Kabelverlängerung Conrad-Sensor (3 Pole)
+* Lötkolben + Helfer + Zinn
+* Steckdose
+* Verteiler dreifach mit ganz kurzem Kabel
+* Stecker weiblich für China-Sensoren
+* Frage: Stecker männlich in Steckbrett - wie isolieren?
+
+
 ## Oliver
 
 |  Item | Seller | Amount | Price/piece | Shipping | Status |
