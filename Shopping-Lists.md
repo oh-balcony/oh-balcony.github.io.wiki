@@ -32,7 +32,7 @@
 * Schlauch von Pumpe zu Basisteil, innen: 10-11mm
 * Gardena-Schlauch-Adapter
 * Conrad: Teile abholen
-* Lösung Kabelverlängerung Schwimmschalter (2 Pole)
+* Lösung Kabelverlängerung Schwimmschalter (2 Pole). Kabel: 3mm, zwei Drähte je 2,5mm; Drähte in Kabel: 3x 1mm
 * Lösung Kabelverlängerung Conrad-Sensor (3 Pole)
 * Lötkolben + Helfer + Zinn
 * Steckdose
