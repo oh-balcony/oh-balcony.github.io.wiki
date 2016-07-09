@@ -39,7 +39,7 @@
 * Verteiler dreifach mit ganz kurzem Kabel
 * Stecker weiblich für China-Sensoren
 * Frage: Stecker männlich in Steckbrett - wie isolieren?
-
+* Befestigungsschrauben für Raspberry & Relays 2mm / Kopf: max: 5mm, Abstandshalter, Muttern
 
 ## Oliver
 
