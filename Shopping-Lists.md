@@ -42,7 +42,7 @@
 * Befestigungsschrauben für Raspberry & Relays 2mm / Kopf: max: 5mm, Abstandshalter, Muttern
 * Gardena Micro-Drip Stoppeln groß & klein
 * Gardena Micro-Drip Umstecker von groß auf mehrere kleine
-* Lusterklemmen < 1,5mm
+* Lusterklemmen 0,75mm²; 0.14mm²
 
 ## Oliver
 
