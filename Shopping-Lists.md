@@ -40,6 +40,9 @@
 * Stecker weiblich für China-Sensoren
 * Frage: Stecker männlich in Steckbrett - wie isolieren?
 * Befestigungsschrauben für Raspberry & Relays 2mm / Kopf: max: 5mm, Abstandshalter, Muttern
+* Gardena Micro-Drip Stoppeln groß & klein
+* Gardena Micro-Drip Umstecker von groß auf mehrere kleine
+* Lusterklemmen < 1,5mm
 
 ## Oliver
 
