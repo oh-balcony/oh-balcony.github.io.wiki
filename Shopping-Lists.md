@@ -12,9 +12,9 @@
 | Schwimmschalter (horizontal) (Alternativen: [Amazon](https://www.amazon.de/dp/B00AKW29U2/), [Conrad](https://www.conrad.at/de/schwimmerschalter-250-vac-100-vdc-1-a-1-schliesser-1-oeffner-gentech-lcs-01-ip65-1-st-155027.html), [Ali](http://de.aliexpress.com/item/Free-Shipping-PP-Low-Pressure-Side-Mount-Horizontal-Water-Level-Sensor-Controller-Liquid-Float-Switch-For/32624773369.html?spm=2114.010208.3.113.LXrKNL&ws_ab_test=searchweb201556_0,searchweb201602_2_10017_10021_507_10022_10020_10009_10008_10018_10019_101,searchweb201603_6&btsid=5a896c8f-41f6-482a-b37c-b7899197f25b)) | [Amazon](https://www.amazon.de/dp/B00CFPHHHM/) | 1 | € 4,38 | - | :white_check_mark: |
 | Relay (4-fach) | [Amazon](https://www.amazon.de/dp/B00X3VRMPY/) | 1 | € 7,99 | - | :white_check_mark: |
 | Raspberry Pi Netzteil 2500mA | [Conrad](https://www.conrad.at/de/usb-ladegeraet-steckdose-hn-power-hnp15-microusbl6-ausgangsstrom-max-2500-ma-1-x-micro-usb-raspberry-pi-3-geeignet-1426025.html) | 1 | € 10,99 | - | :white_check_mark: |
-| Pumpe | [Conrad](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-11049259-1260-lh-15-m-552372.html) | 1 | € 29,99 | - | :white_check_mark: |
+| Pumpe (zu laut!) | [Conrad](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-11049259-1260-lh-15-m-552372.html) | 1 | € 29,99 | - | :white_check_mark: |
 | Pumpe | [Conrad](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-14301259-1200-lh-11-m-1435463.html) | 1 | € 19,99 | - | BESTELLT |
-| Pumpe Netzteil 12V 6A | [Amazon](https://www.amazon.de/dp/B00ABYBQSK/) | 1 | € 13,99 | - | BESTELLT |
+| Pumpe Netzteil 12V 6A (nicht stark genug!) | [Amazon](https://www.amazon.de/dp/B00ABYBQSK/) | 1 | € 13,99 | - | :white_check_mark: |
 | Wassertank | [Amazon](https://www.amazon.de/dp/B0154LUZ40/) | 1 | € 39,95 | € 4,90 | :white_check_mark: |
 | | | | | | |
 
