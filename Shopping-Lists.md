@@ -17,36 +17,8 @@
 | Schlauchadapter Pumpe/Verteilerrohr ([Amazon](https://www.amazon.de/Schlauchverbinder-Kunststoff/b/ref=bl_dp_s_web_3201562031?ie=UTF8&node=3201562031&field-lbr_brands_browse-bin=Schlauchverbinder+Kunststoff), [Amazon](https://www.amazon.de/Schlauchverbinder-Reduzierst%C3%BCck-Aquarium-Druckluft-Otto-Harvest/dp/B00F971XHI/ref=pd_sim_199_2?ie=UTF8&dpID=31JFWc88H2L&dpSrc=sims&preST=_AC_UL160_SR160%2C160_&refRID=VS71FPZWMTG0JRW6N04A)) |  |  |  |  | - |
 | Micro-Drip Verteilerrohr |  |  |  |  | - |
 | Micro-Drip Reihentropfer |  |  |  |  | - |
-| Wassertank | [Amazon](https://www.amazon.de/dp/B0154LUZ40/) | 1 | € 39,95 | € 4,90 | BESTELLT |
+| Wassertank | [Amazon](https://www.amazon.de/dp/B0154LUZ40/) | 1 | € 39,95 | € 4,90 | :white_check_mark: |
 | | | | | | |
-
-* Verteilersteckdose Outdoor, 3-fach, Kabel: mind. 370cm
-* Stromkabel, 2-polig 12V DC 6A, mind. 10m
-* Stromdraht, 12V DC 6A, 50cm
-* Netzgerät Anschlussstück
-* Sensorkabel, 3-polig für Conrad-Feuchtigkeits-Sensoren, 2-polig für China-Feuchtigkeitssensoren und Wasserstandssensoren, mind. 20m
-* Sensordraht, für Steckbrücken, 50cm
-* (Steckbrückendraht)
-* Frage: wie komme ich von Feuchtigkeitssensor auf Sensorkabel und dann in Steckbrett?
-
-* Schlauch von Pumpe zu Basisteil, innen: 10-11mm
-* Gardena-Schlauch-Adapter
-* Conrad: Teile abholen
-* Lösung Kabelverlängerung Schwimmschalter (2 Pole). Kabel: 3mm, zwei Drähte je 2,5mm; Drähte in Kabel: 3x 1mm
-* Lösung Kabelverlängerung Conrad-Sensor (3 Pole)
-* Lötkolben + Helfer + Zinn
-* Steckdose
-* Verteiler dreifach mit ganz kurzem Kabel
-* Stecker weiblich für China-Sensoren
-* Frage: Stecker männlich in Steckbrett - wie isolieren?
-* Befestigungsschrauben für Raspberry & Relays 2mm / Kopf: max: 5mm, Abstandshalter, Muttern
-* Gardena Micro-Drip Stoppeln groß & klein
-* Gardena Micro-Drip Umstecker von groß auf mehrere kleine
-* Lusterklemmen 0,75mm²; 0.14mm²
-
-* M16 umtauschen
-* Bohrer für Kabelverschraubungen
-* Schrumpfschläuche f. schwimmschalterverlängerung
 
 ## Oliver
 
