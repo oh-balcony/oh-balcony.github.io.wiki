@@ -2,7 +2,7 @@ Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit
 
 ### Seeed Studio Feuchtigkeitssensor SEN92355P
 
-<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed_sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed_sensor.jpg" height="200"></a>
+<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed-sensor.jpg" height="200"></a>
 
 Bei Conrad Electronic habe ich diesen Feuchtigkeitssensor gekauft. Er funktioniert indem er eine niedrige Spannung zwischen den Kontakten anlegt und den Widerstand misst. Ist die Erde feuchter, ist der Widerstand logischerweise geringer.
 
