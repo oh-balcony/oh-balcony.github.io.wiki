@@ -6,6 +6,12 @@ Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss 
 
 Eine Pumpe kann Wasser aus dem Wassertank befördern und über Schläuche an die Pflanzen verteilen.
 
+### Schlauchsystem
+
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/micro-drip.jpg">
+
+Sehr zu empfehlen ist das Gardena Micro-Drip System. Es ist leicht erweiterbar und die Schläuche (Verteilerrohr) und Tropfer (Reihentropfer bzw. Endtropfer) lassen sich im Baumarkt kaufen.
+
 ### [[Ventile]]
 
 Ventile können dazu dienen den Fluss von Wasser zu steuern. Dies ermöglicht mit einer einzelnen Pumpe, mehrere Bewässerungszonen (ein oder mehrere Blumentöpfe bzw. Blumenbeete) unabhängig voneinander anzusprechen.
