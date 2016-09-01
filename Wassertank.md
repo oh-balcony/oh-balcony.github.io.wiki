@@ -8,4 +8,5 @@ Ich (Hermann) habe mich für diese Wassertonne, die 100 Liter fasst, entschieden
 
 Der Füllautomat ist eine nette Beigabe. Dieser lässt sich an einer Dachrinne anschließen (dazu muss diese angebohrt werden) und dann wird die Tonne automatisch mit Regenwasser befüllt. Habe ich noch nicht ausprobiert. So einen Füllautomat kann man natürlich auch extra kaufen.
 
+* Kaufpreis (Juni 2016): 39,95 € + 4,90 € (Versand)
 * [bei Amazon](https://www.amazon.de/dp/B0154LUZ40/)
