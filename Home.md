@@ -1,3 +1,0 @@
-* [[Ideensammlung]]
-* [[Board]]
-* [[Komponenten]]
