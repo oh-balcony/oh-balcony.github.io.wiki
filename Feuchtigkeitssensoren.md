@@ -5,21 +5,30 @@ Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit
 <a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed_sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed_sensor.jpg" height="200"></a>
 
 Bei Conrad Electronic habe ich diesen Feuchtigkeitssensor gekauft. Er funktioniert indem er eine niedrige Spannung zwischen den Kontakten anlegt und den Widerstand misst. Ist die Erde feuchter, ist der Widerstand logischerweise geringer.
-Leider sind schon nach weniger Wochen Verwendung deutliche Korrosionsspuren an den Kontakten vorhanden und ich vermute daher dass die Lebensdauer nicht sehr lang sein wird. Besser ist wohl in einen kapazitiven Sensor zu investieren (siehe unten).
 
+Leider sind schon nach wenigen Wochen Verwendung deutliche Korrosionsspuren an den Kontakten vorhanden und ich vermute daher dass die Lebensdauer nicht sehr lang sein wird. Besser ist wohl in einen kapazitiven Sensor zu investieren (siehe unten).
+
+* Preis (September 2016): 6,29 €
 * [bei Conrad](https://www.conrad.at/de/seeed-studio-feuchtigkeitssensor-sen92355p-passend-fuer-serie-c-control-duino-grove-1369548.html)
 
 ### China-Sensor
 
 <a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg" height="200"></a>
 
-Sehr günstige Feuchtigkeitssensor, die auch den Widerstand messen, gibt es direkt aus China zu bestellen.
+Sehr günstige Feuchtigkeitssensoren, die auch den Widerstand messen, gibt es direkt aus China zu bestellen.
 Ich habe 7 Stück für je 44 Cent (inkl. Versand!) gekauft und sie kamen auch tatsächlich nach ein paar Wochen an. Wenn sie dem gezeigten Bild entsprechen kann ich sie allerdings nicht empfehlen. Nach dem Stecken in die Erde sind sie schon nach wenigen Tagen (!) stark korrodiert und nach einer Woche war von dem Metall unter der Erde nichts mehr übrig. Natürlich funktionieren sie dann nicht mehr.
 Ich denke man sollte zumindest darauf achten, dass die Kontakte goldbeschichtet sind.
 Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die Erde gelangen, was insbesondere bei essbaren Pflanzen ein großes Problem wäre!
 
 * Preis: 0,44 € (inkl. Versand!)
-* z.B. [bei Aliexpress](http://de.aliexpress.com/item/10pcs-lot-soil-the-hygrometer-detection-module-soil-moisture-sensor-Robot-smart-car-For-UNO-R3/1966071577.html?isOrigTitle=true)
+* z.B. [bei Aliexpress](http://de.aliexpress.com/item/10pcs-lot-soil-the-hygrometer-detection-module-soil-moisture-sensor-Robot-smart-car-For-UNO-R3/1966071577.html)
+
+### Gravity: Analog Capacitive Soil Moisture Sensor
+
+Anders als die obigens Sensoren, funktioniert dieser kapazitiv uns soll daher korrosionssicher sein. Ich habe 3 Stück bestellt und werde diese sobald wie möglich ausprobieren.
+
+* Preis (September 2016): 7,09 € (plus Versand)
+* [bei DFRobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1385)
 
 ### Vegetronix VH-400
 
@@ -27,4 +36,5 @@ Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die 
 
 Auch ein kapazitiver Sensor aber deutlich teurer als der von DFRobot, deshalb noch nicht bestellt und ausprobiert.
 
+* Preis (September 2016): 39,95 - 55,95 $
 * [beim Hersteller](http://www.vegetronix.com/Products/VH400/)
