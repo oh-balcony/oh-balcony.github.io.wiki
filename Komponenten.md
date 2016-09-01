@@ -1,6 +1,6 @@
 ### [[Wassertank]]
 
-Eine Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
+Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
 
 ### [[Pumpe]]
 
