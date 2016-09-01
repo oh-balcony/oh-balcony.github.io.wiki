@@ -2,6 +2,8 @@ Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit
 
 ### Seeed Studio Feuchtigkeitssensor SEN92355P
 
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/seeed_sensor.jpg" height="200">
+
 Bei Conrad Electronic habe ich diesen Feuchtigkeitssensor gekauft. Er funktioniert indem er eine niedrige Spannung zwischen den Kontakten anlegt und den Widerstand misst. Ist die Erde feuchter, ist der Widerstand logischerweise geringer.
 Leider sind schon nach weniger Wochen Verwendung deutliche Korrosionsspuren an den Kontakten vorhanden und ich vermute daher dass die Lebensdauer nicht sehr lang sein wird. Besser ist wohl in einen kapazitiven Sensor zu investieren (siehe unten).
 
@@ -9,7 +11,7 @@ Leider sind schon nach weniger Wochen Verwendung deutliche Korrosionsspuren an d
 
 ### China-Sensor
 
-<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix_vh400.jpg" height="200">
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg" height="200">
 
 Sehr günstige Feuchtigkeitssensor, die auch den Widerstand messen, gibt es direkt aus China zu bestellen.
 Ich habe 7 Stück für je 44 Cent (inkl. Versand!) gekauft und sie kamen auch tatsächlich nach ein paar Wochen an. Wenn sie dem gezeigten Bild entsprechen kann ich sie allerdings nicht empfehlen. Nach dem Stecken in die Erde sind sie schon nach wenigen Tagen (!) stark korrodiert und nach einer Woche war von dem Metall unter der Erde nichts mehr übrig. Natürlich funktionieren sie dann nicht mehr.
