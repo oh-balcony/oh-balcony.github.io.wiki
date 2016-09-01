@@ -4,7 +4,7 @@ Eine Wassertonne ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist 
 
 ### [[Pumpe]]
 
-Eine Pumpe kann Wasser aus einem Gefäß (z.B. Regentonne, Kübel) befördern und über Schläuche an die Pflanzen verteilen.
+Eine Pumpe kann Wasser aus der Wassertonne befördern und über Schläuche an die Pflanzen verteilen.
 
 ### [[Ventile]]
 
