@@ -1,3 +1,5 @@
+Eine Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
+
 ### Strata 100 Liter Tonne
 
 Ich (Hermann) habe mich für diese Wassertonne, die 100 Liter fasst, entschieden. Den Fußstand verwende ich nicht, ich hab sie direkt auf den Boden gestellt. Sie ist ein bisschen wackelig. Ist sie am Balkon Wind ausgesetzt sollte man sie wohl fixieren (z.B. festbinden) - insbesondere wenn sie leer ist.
