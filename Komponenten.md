@@ -1,10 +1,10 @@
-### [[Wassertonne]]
+### [[Wassertank]]
 
-Eine Wassertonne ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
+Eine Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
 
 ### [[Pumpe]]
 
-Eine Pumpe kann Wasser aus der Wassertonne befördern und über Schläuche an die Pflanzen verteilen.
+Eine Pumpe kann Wasser aus der Wassertank befördern und über Schläuche an die Pflanzen verteilen.
 
 ### [[Ventile]]
 
