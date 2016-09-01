@@ -20,10 +20,12 @@ Ich habe 7 Stück für je 44 Cent (inkl. Versand!) gekauft und sie kamen auch ta
 Ich denke man sollte zumindest darauf achten, dass die Kontakte goldbeschichtet sind.
 Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die Erde gelangen, was insbesondere bei essbaren Pflanzen ein großes Problem wäre!
 
-* Preis: 0,44 € (inkl. Versand!)
+* Preis (September 2016): 0,44 € (inkl. Versand!)
 * z.B. [bei Aliexpress](http://de.aliexpress.com/item/10pcs-lot-soil-the-hygrometer-detection-module-soil-moisture-sensor-Robot-smart-car-For-UNO-R3/1966071577.html)
 
 ### Gravity: Analog Capacitive Soil Moisture Sensor
+
+<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/dfrobot-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/dfrobot-sensor.jpg" height="200"></a>
 
 Anders als die obigens Sensoren, funktioniert dieser kapazitiv uns soll daher korrosionssicher sein. Ich habe 3 Stück bestellt und werde diese sobald wie möglich ausprobieren.
 
