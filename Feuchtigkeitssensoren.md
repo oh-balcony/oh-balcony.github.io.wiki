@@ -1,4 +1,4 @@
-[[<- Überblick über alle Komponeten|Komponenten]]
+[[Überblick über alle Komponeten|Komponenten]]
 
 Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit in der Erde zu messen um zu entscheiden ob gegossen werden soll.
 
