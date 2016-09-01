@@ -4,7 +4,7 @@ Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss 
 
 ### [[Pumpe]]
 
-Eine Pumpe kann Wasser aus der Wassertank befördern und über Schläuche an die Pflanzen verteilen.
+Eine Pumpe kann Wasser aus dem Wassertank befördern und über Schläuche an die Pflanzen verteilen.
 
 ### [[Ventile]]
 
