@@ -34,7 +34,7 @@ Anders als die obigen Sensoren, funktioniert dieser kapazitiv uns soll daher kor
 
 ### Vegetronix VH-400
 
-<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg" height="200"></a>
+<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg"></a>
 
 Auch ein kapazitiver Sensor aber deutlich teurer als der von DFRobot, deshalb noch nicht bestellt und ausprobiert.
 
