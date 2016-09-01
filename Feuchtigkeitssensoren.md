@@ -11,7 +11,7 @@ Leider sind schon nach weniger Wochen Verwendung deutliche Korrosionsspuren an d
 
 ### China-Sensor
 
-<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg" height="200">
+<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg" height="200"></a>
 
 Sehr günstige Feuchtigkeitssensor, die auch den Widerstand messen, gibt es direkt aus China zu bestellen.
 Ich habe 7 Stück für je 44 Cent (inkl. Versand!) gekauft und sie kamen auch tatsächlich nach ein paar Wochen an. Wenn sie dem gezeigten Bild entsprechen kann ich sie allerdings nicht empfehlen. Nach dem Stecken in die Erde sind sie schon nach wenigen Tagen (!) stark korrodiert und nach einer Woche war von dem Metall unter der Erde nichts mehr übrig. Natürlich funktionieren sie dann nicht mehr.
@@ -23,7 +23,7 @@ Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die 
 
 ### Vegetronix VH-400
 
-<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix_vh400.jpg" height="200">
+<a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix_vh400.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix_vh400.jpg" height="200"></a>
 
 Auch ein kapazitiver Sensor aber deutlich teurer als der von DFRobot, deshalb noch nicht bestellt und ausprobiert.
 
