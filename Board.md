@@ -40,10 +40,8 @@ Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smi
 Nützliches Zubehör:
 * [T-Cobbler Breakout](https://www.adafruit.com/products/1754), oder [inkl. Breadboard](http://www.amazon.de/Neuftech-T-Cobbler-Raspberry-Breadboard-Steckboard/dp/B0144HFO0A/)
 * Breadboard
-* Kühlkörper, z.B. [Amazon](http://www.amazon.de/Kühlkörper-für-Raspberry-Aluminium-Performance/dp/B01CP4JRPW/)
 
 ## Starter Kits
-
 
 * Arduino: https://www.arduino.cc/en/Main/ArduinoStarterKit
 * Starter Kit: https://www.cooking-hacks.com/starter-kit
