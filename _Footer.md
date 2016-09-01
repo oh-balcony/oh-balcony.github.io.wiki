@@ -1,1 +1,1 @@
-[[Oh, Balcony|Home]] ist Oliver und Hermanns System zur automatischen Bewässerung der Pflanzen auf unserem Balkon.
+[[Oh, Balcony|Home]] ist Oliver und Hermanns System zur automatischen Bewässerung der Pflanzen auf unserem Balkon mit Hilfe eines Raspberry Pi bzw. Arduino.
