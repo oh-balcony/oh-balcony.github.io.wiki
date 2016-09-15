@@ -27,7 +27,7 @@ Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die 
 
 <a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/dfrobot-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/dfrobot-sensor.jpg" height="200"></a>
 
-Anders als die obigen Sensoren, funktioniert dieser kapazitiv uns soll daher korrosionssicher sein. Ich habe 3 Stück bestellt und werde diese sobald wie möglich ausprobieren.
+Anders als die obigen Sensoren, funktioniert dieser kapazitiv und soll daher korrosionssicher sein. Ich habe 3 Stück bestellt und werde diese sobald wie möglich ausprobieren.
 
 * Preis (September 2016): 7,09 € (plus Versand)
 * [bei DFRobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1385)
