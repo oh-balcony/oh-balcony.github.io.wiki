@@ -4,7 +4,7 @@ Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Com
 
 ### [[Wassertank]]
 
-Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
+Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns). Wasserstandssensoren können eingesetzt werden um den Füllstand des Tanks zu überwachen (siehe unten).
 
 ### [[Pumpe]]
 
@@ -24,4 +24,8 @@ Falls ein Wasseranschluss zur Verfügung steht, kann ein Ventil direkt an der Wa
 
 ### [[Feuchtigkeitssensoren]]
 
-Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit in der Erde zu messen um zu entscheiden ob gegossen werden soll.
+Ein [[Feuchtigkeitssensor|Feuchtigkeitssensoren]] (engl. Soil moisture sensor) dient dazu die Feuchtigkeit in der Erde zu messen um zu entscheiden ob gegossen werden soll.
+
+### [Wasserstandssensoren]]
+
+[[Wasserstandssensoren]] dienen dazu den Füllstand im [[Wassertank]] zu überwachen, um z.B. die Bewässerung zu stoppen, wenn kein Wasser mehr vorhanden ist.
