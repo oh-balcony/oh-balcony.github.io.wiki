@@ -1,6 +1,6 @@
 ### [[Controller]]
 
-Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Computer. Hermann hat sich für den Raspberry Pi 3 entschieden und Oliver für den Arduino/Genuino MKR1000.
+Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Computer. Hermann hat sich für den Raspberry Pi 3 entschieden und Oliver für den Arduino/Genuino MKR1000. Die Software die auf dem Controller installiert wird ist unter [[Software]] beschrieben.
 
 ### [[Wassertank]]
 
