@@ -1,4 +1,4 @@
-Ein Feuchtigkeitssensor (engl. Soil moisture sensor) dient dazu die Feuchtigkeit in der Erde zu messen um zu entscheiden ob gegossen werden soll.
+Welcher Feuchtigkeitssensor (engl. Soil moisture sensor) kann verwendet werden um die Feuchtigkeit in der Erde zu messen um zu entscheiden ob gegossen werden soll?
 
 ### Seeed Studio Feuchtigkeitssensor SEN92355P
 
