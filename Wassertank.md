@@ -1,4 +1,4 @@
-Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
+Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns). Ein [[Wasserstandssensor|Wasserstandssensoren]] kann eingesetzt werden um den Füllstand des Tanks zu überwachen.
 
 ### Strata 100 Liter Tonne
 
