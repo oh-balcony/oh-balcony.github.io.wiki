@@ -2,7 +2,7 @@ Die Software-Architektur des Oh, Balcony! Systems besteht derzeit aus zwei Teile
 
 ## Controller-Software
 
-[oh-raspi](https://github.com/oh-balcony/oh-raspi) läuft direkt auf dem Raspberry Pi und steuert die [[Komponenten]]. Die Sensordaten werden regelmäßig ausgelesen und an das Web-Service gesendet (z.B. 1 mal pro Minute). Zugleich schickt das Web-Service Instruktionen zurück ob bewässert werden soll, nämlich ob die Pumpeein- bzw ausgeschaltet und ob Ventile geöffnet bzw. geschlossen werden sollen.
+[oh-raspi](https://github.com/oh-balcony/oh-raspi) läuft direkt auf dem Raspberry Pi und steuert die [[Komponenten]]. Die Sensordaten werden regelmäßig ausgelesen und an das Web-Service gesendet (z.B. 1 mal pro Minute). Zugleich schickt das Web-Service Instruktionen zurück ob bewässert werden soll, nämlich ob die Pumpe ein- bzw. ausgeschaltet werden soll und ob Ventile geöffnet bzw. geschlossen werden sollen.
 
 ## Web-Service
 
