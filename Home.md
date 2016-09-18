@@ -6,8 +6,8 @@ Wir nennen unser Projekt und das entwickelte System „Oh, Balcony!“.
 
 In diesem Wiki wollen wir unsere Arbeit und Erfahrungen beschreiben, damit jeder dieses System nachbauen und erweitern kann.
 
-Derzeit ist das Wiki noch in Arbeit. Folgende Seiten sind vorhanden:
+Derzeit ist das Wiki noch in Arbeit.
 
+Folgende Einstiegsseiten sind vorhanden:
 * [[Komponenten]]
 * [[Software]]
-* [[Board]]
