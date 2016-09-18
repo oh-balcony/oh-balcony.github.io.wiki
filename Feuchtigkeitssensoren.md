@@ -11,7 +11,7 @@ Leider sind schon nach wenigen Wochen Verwendung deutliche Korrosionsspuren an d
 * Preis (September 2016): 6,29 €
 * [bei Conrad](https://www.conrad.at/de/seeed-studio-feuchtigkeitssensor-sen92355p-passend-fuer-serie-c-control-duino-grove-1369548.html)
 
-### China-Sensor
+### China-Sensor (YL-69)
 
 <a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/china-sensor.jpg" height="200"></a>
 
