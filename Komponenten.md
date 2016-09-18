@@ -1,3 +1,7 @@
+### [[Controller]]
+
+Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Computer. Hermann hat sich für den Raspberry Pi 3 entschieden und Oliver für den Arduino/Genuino MKR1000.
+
 ### [[Wassertank]]
 
 Ein Wassertank (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns).
