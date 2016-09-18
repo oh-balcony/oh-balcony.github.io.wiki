@@ -28,4 +28,4 @@ Ein [[Feuchtigkeitssensor|Feuchtigkeitssensoren]] (engl. Soil moisture sensor) d
 
 ### [[Wasserstandssensoren]]
 
-[[Wasserstandssensoren]] (engl. Water Level Sensor) dienen dazu den Füllstand im [[Wassertank]] zu überwachen, um z.B. die Bewässerung zu stoppen, wenn kein Wasser mehr vorhanden ist.
+[[Wasserstandssensoren]] (engl. water level sensor) dienen dazu den Füllstand im [[Wassertank]] zu überwachen, um z.B. die Bewässerung zu stoppen, wenn kein Wasser mehr vorhanden ist. Dafür eignen sich z.B. Schwimmschalter (engl. float switch).
