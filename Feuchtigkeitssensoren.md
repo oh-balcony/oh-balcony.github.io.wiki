@@ -40,3 +40,7 @@ Auch ein kapazitiver Sensor aber deutlich teurer als der von DFRobot, deshalb no
 
 * Preis (September 2016): 39,95 - 55,95 $
 * [beim Hersteller](http://www.vegetronix.com/Products/VH400/)
+
+### Links zum Thema
+
+* [Erdfeuchte - Bewässerung, im Raspberry Pi Forum](http://www.forum-raspberrypi.de/Thread-erdfeuchte-bewaesserung)
