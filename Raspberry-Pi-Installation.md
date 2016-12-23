@@ -10,8 +10,8 @@ Then insert the SD card into the Raspberry Pi.
 
 ### Upgrade
 
-    sudo aptitude update
-    sudo aptitude full-upgrade
+    sudo apt update
+    sudo apt full-upgrade
 
 ### Raspberry Pi Configuration
 
