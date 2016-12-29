@@ -4,11 +4,11 @@ Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Com
 
 ### [[Wassertank]]
 
-Ein [[Wassertank]] (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns). Ein [[Wasserstandssensor|Wasserstandssensoren]] kann eingesetzt werden um den Füllstand des Tanks zu überwachen.
+Ein [[Wassertank]] (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist (wie bei uns). Ein [[Wasserstandssensor|Wasserstandssensoren]] kann eingesetzt werden um den Füllstand des Tanks zu überwachen. Falls gewünscht können auch mehrere Tanks verwendet werden.
 
 ### [[Pumpe]]
 
-Eine [[Pumpe]] kann Wasser aus dem Wassertank befördern und über Schläuche an die Pflanzen verteilen.
+Eine [[Pumpe]] kann Wasser aus dem Wassertank befördern und über Schläuche an die Pflanzen verteilen. Es können auch mehrere Pumpen angesteuert werden.
 
 ### Schlauchsystem
 
