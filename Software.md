@@ -6,7 +6,7 @@ Die Software-Architektur des Oh, Balcony! Systems besteht aus mehreren Teilen: D
 
 ## Server
 
-[oh-balcony-server](https://github.com/oh-balcony/oh-balcony-server) verwaltet die aufgezeichneten Sensordaten und beinhaltet die eigentliche Entscheidungslogik, ob zu einem bestimmten Zeitpunkt bewässert werden soll.
+[oh-balcony-server](https://github.com/oh-balcony/oh-balcony-server) verwaltet die aufgezeichneten Sensordaten und beinhaltet die eigentliche Entscheidungslogik, ob und wie zu einem bestimmten Zeitpunkt bewässert werden soll.
 Es kann entweder direkt auf dem gleichen Raspberry Pi, der als Controller fungiert, installiert werden, oder auf einem anderen Rechner im lokalen Netzwerk, oder auch in der Cloud.
 
 ## Web User Interface
