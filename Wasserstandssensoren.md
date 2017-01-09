@@ -9,7 +9,7 @@ Schwimmschalter sind einfache Bauteile und günstig in unterschiedlichen Ausfüh
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/float_switch_open.jpg">
 (Schalter offen)
 
-<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/float_switch_closed.jpg" height="200">
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/float_switch_closed.jpg">
 (Schalter geschlossen)
 
 Zur Montage muss man pro Schwimmschalter ein Loch in den Tank bohren. Dort wird der Schwimmschalter eingesetzt. Wichtig ist dass der Schwimmschalter eine Gummidichtung hat, damit der Tank dann wieder dicht ist.
