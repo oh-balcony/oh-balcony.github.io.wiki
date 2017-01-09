@@ -2,7 +2,7 @@ Welches Board eignet sich am besten zur Steuerung der Balkonbewässerung?
 
 ## Raspberry Pi 3 Modell B
 
-Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen (z.B. Python) ansprechen. Einfache HTTP-Kommunikation, da es unzählige gute Libraries gibt.
+Vorteil: Linux on board. Sensoren lassen sich somit auch mit "high-level" Programmiersprachen (z.B. Python) ansprechen. Einfache HTTP-Kommunikation, da es unzählige gute Libraries gibt.
 
 Nachteile:
 * eventuell over-powered (CPU, RAM, HDMI, ...), daher höherer Stromverbrauch als Arduino bzw. ältere Raspberry Pi Modelle.
