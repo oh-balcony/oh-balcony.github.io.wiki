@@ -8,6 +8,7 @@ Nachteile:
 * eventuell over-powered (CPU, RAM, HDMI, ...), daher höherer Stromverbrauch als Arduino bzw. ältere Raspberry Pi Modelle.
 * Raspi hat keine analogen Eingänge, man braucht einen Analog-Digital-Wandler. Siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008).
 
+
 * Preis: € 38,25 (inkl. Versand)
 * z.B. [bei Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
 
