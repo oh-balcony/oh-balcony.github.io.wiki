@@ -6,7 +6,7 @@ Ich habe mich für diese Pumpe entschieden:
 
 ## Niedervolt-Tauchpumpe Comet 1430.12.59 1200 l/h 11 m
 
-<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/pump.jpg">
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/pump_comet.jpg">
 
 Mit 1,1 bar Förderdruck und 1200 Liter/Stunde ist sie ausreichend stark für meinen Balkon und dabei nicht allzu laut.
 
