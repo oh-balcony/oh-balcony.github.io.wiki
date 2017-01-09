@@ -4,7 +4,7 @@ Falls ein Wasseranschluss zur Verfügung steht, kann ein Ventil direkt an der Wa
 
 Bei AliExpress habe ich ein Ventil gefunden, das perfekt geignet ist um das Gardena Micro-Drip Verteilerrohr (4,6 mm / 3/16") zu sperren bzw. zu öffnen:
 
-
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/valve.jpg">
 
 * Preis (Jänner 2017): 3,33 €
 * [bei AliExpress](https://aliexpress.com/item//32600744015.html)
