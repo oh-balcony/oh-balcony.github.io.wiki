@@ -1,1 +1,1 @@
-[[Oh, Balcony|Home]] ist Oliver und Hermanns System zur automatischen Bewässerung der Pflanzen auf unserem Balkon mit Hilfe eines Raspberry Pi bzw. Arduino.
+[[Oh, Balcony|Home]] ist Oliver und Hermanns System zur automatischen Bewässerung der Pflanzen auf unserem Balkon mit Hilfe eines Raspberry Pi bzw. Arduino. Das flexible System zur Balkonbewässerung lässt sich beliebig um Komponenten wie Wassertanks, Pumpen, Ventile, Feuchtigkeitssensoren, Schläuche (z.B. Gardena Micro-Drip) erweitern und so auch zur Bewässerung eines ganzen Garten einsetzen.
