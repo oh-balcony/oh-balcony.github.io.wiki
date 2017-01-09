@@ -1,0 +1,12 @@
+Ventile können dazu dienen den Fluss von Wasser zu steuern. Dies ermöglicht - mit einer einzelnen Pumpe - mehrere Bewässerungszonen (ein oder mehrere Blumentöpfe bzw. Blumenbeete) unabhängig voneinander anzusprechen.
+
+Falls ein Wasseranschluss zur Verfügung steht, kann ein Ventil direkt an der Wasserleitung auch Wassertonne und Pumpe ersetzen. (Wir haben keinen Wasseranschluss am Balkon, deshalb haben wir keine Erfahrung mit so einem Setup.)
+
+Bei AliExpress habe ich ein Ventil gefunden, das perfekt geignet ist um das Gardena Micro-Drip Verteilerrohr (4,6 mm / 3/16") zu sperren bzw. zu öffnen:
+
+
+
+* Preis (Jänner 2017): 3,33 €
+* [bei AliExpress](https://aliexpress.com/item//32600744015.html)
+
+Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können.
