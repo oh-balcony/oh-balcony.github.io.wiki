@@ -1,4 +1,21 @@
-# Welches Board eignet sich am besten?
+Welches Board eignet sich am besten zur Steuerung der Balkonbewässerung?
+
+## Raspberry Pi 3 Modell B
+
+Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen (z.B. Python) ansprechen. Einfache HTTP-Kommunikation, da es unzählige gute Libraries gibt.
+
+Nachteile:
+* eventuell over-powered (CPU, RAM, HDMI, ...), daher höherer Stromverbrauch als Arduino bzw. ältere Raspberry Pi Modelle.
+* Raspi hat keine analogen Eingänge, man braucht einen Analog-Digital-Wandler. Siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008).
+
+* Preis: € 38,25 (inkl. Versand)
+* z.B. [bei Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
+
+Nützliches Zubehör:
+* [T-Cobbler Breakout](https://www.adafruit.com/products/1754)
+* Breadboard
+* ADC-Chip (MCP3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html)
+* Relays zum Schalten der Pumpe und der Ventile
 
 ## Genuino MKR1000
 Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
@@ -25,21 +42,6 @@ https://www.arduino.cc/en/Main/ArduinoBoardYun
 - https://store.arduino.cc/product/E000024 (+ 48 input/outputs, 20€, Texas instrument only?)
 - https://store.arduino.cc/product/E000067 (sehr günstiger Bausatz, 12 I/O, 11€)
 - https://store.arduino.cc/product/GBX00053 (günstiger Bausatz, 20 I/O, 20€)
-
-
-## Raspberry Pi 3 Modell B
-
-Vorteil: Linux on board, Sensoren lassen sich somit auch mit "high-level" Programmiersprachen ansprechen. Einfache HTTP-Kommunikation, da es schon Libraries gibt.
-
-Nachteil: Over-powered (CPU, RAM, HDMI, ...). Höherer Stromverbrauch.
-
-Nachteil: Raspi hat keine analogen Eingänge, man braucht einen Analog-Digital-Wandler. Siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html).
-
-Preis: € 38,25 (inkl. Versand, [Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
-
-Nützliches Zubehör:
-* [T-Cobbler Breakout](https://www.adafruit.com/products/1754), oder [inkl. Breadboard](http://www.amazon.de/Neuftech-T-Cobbler-Raspberry-Breadboard-Steckboard/dp/B0144HFO0A/)
-* Breadboard
 
 ## Starter Kits
 
