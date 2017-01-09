@@ -1,4 +1,4 @@
-Die Software-Architektur des Oh, Balcony! Systems besteht derzeit aus mehreren Teilen: Der Controller-Software (**oh-raspi**) und einem Server (**oh-balcony-server**), sowie dem dazugehörigen Web User Interface (**oh-balcony-web**).
+Die Software-Architektur des Oh, Balcony! Systems besteht aus mehreren Teilen: Der Controller-Software (**oh-raspi**) und einem Server (**oh-balcony-server**), sowie dem dazugehörigen Web User Interface (**oh-balcony-web**).
 
 ## Controller-Software
 
