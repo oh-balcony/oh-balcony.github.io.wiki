@@ -9,4 +9,4 @@ Bei AliExpress habe ich ein Ventil gefunden, das perfekt geignet ist um das Gard
 * Preis (Jänner 2017): 3,33 €
 * [bei AliExpress](https://aliexpress.com/item//32600744015.html)
 
-Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können.
+Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können. Wird Spannung angelegt (12V) dann öffnet sich das Ventil und lässt Wasser durch. Sinnvollerweise muss natürlich wenn die Pumpe eingeschalten wird, zumindest auch eines der Ventile geöffnet werden.
