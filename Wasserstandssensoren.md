@@ -15,7 +15,7 @@ Schwimmschalter sind einfache Bauteile und günstig in unterschiedlichen Ausfüh
 * Preis (Jänner 2017): 1,50 €
 * z.B. [bei AliExpress](https://aliexpress.com/item/Free-Shipping-PP-Low-Pressure-Side-Mount-Horizontal-Water-Level-Sensor-Controller-Liquid-Float-Switch-For/32624773369.html)
 
-Zur Montage muss man pro Schwimmschalter ein Loch in den Tank bohren. Dort wird der Schwimmschalter eingesetzt. Wichtig ist dass der Schwimmschalter eine Gummidichtung hat, damit der Tank dann wieder dicht ist.
+Zur Montage muss man pro Schwimmschalter ein Loch in den Tank bohren. Dort wird der Schwimmschalter eingesetzt. Wichtig ist dass der Schwimmschalter eine Gummidichtung hat, damit der Tank dann wieder dicht ist. Wichtig: Bei einer Dichtungsring wie auf dem zweiten Foto, muss dieser innerhalb des Tanks, nicht außerhalb, angebracht werden, um die Dichtheit zu gewährleisten.
 
 Ein Schalter kann entweder so installiert werden dass er geschlossen ist wenn er unter Wasser ist, oder so dass er geschlossen ist wenn er über Wasser ist. Dazu muss er einfach nur um 180° gedreht werden.
 
