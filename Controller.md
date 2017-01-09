@@ -15,10 +15,11 @@ Preis:
 * z.B. [bei Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
 
 Nützliches Zubehör:
+* Micro-SD-Karte
 * T-Cobbler Breakout, z.B. [bei adafruit](https://www.adafruit.com/products/1754)
 * Breadboard, z.B. [bei Conrad](https://www.conrad.at/de/steckplatine-selbstklebend-polzahl-gesamt-830-l-x-b-x-h-165-x-55-x-85-mm-eic-102-1-st-526835.html)
 * Analog-Digital-Wandler ADC-Chip (MCP3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html)
-* Relays zum Schalten der Pumpe und der Ventile
+* Relays zum Schalten der Pumpe und der Ventile, z.B. [bei Amazon](https://www.amazon.de/dp/B00X3VRMPY/)
 
 ## Arduino/Genuino MKR1000
 Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
