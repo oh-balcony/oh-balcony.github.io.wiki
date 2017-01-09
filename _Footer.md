@@ -1,4 +1,4 @@
-[[Oh, Balcony|Home]] is Oliver and Hermanns system for automated irrigating (watering) of plants on our balcony using a Raspberry Pi or Arduino. The system is extensible with components like tanks, pumps, valves, soil moisture sensors, hoses (e.g. Gardene Micro-Drip) and could also be used as an irrigation controller for a garden. 
+[[Oh, Balcony|Home]] is Oliver and Hermanns system for automated irrigation (watering) of plants on our balcony using a Raspberry Pi or Arduino. The system is extensible with components like tanks, pumps, valves, soil moisture sensors, hoses (e.g. Gardene Micro-Drip) and could also be used as an irrigation controller for a garden. 
 
 --
 
