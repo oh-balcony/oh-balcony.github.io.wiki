@@ -21,4 +21,4 @@ Zur Montage muss man pro Schwimmschalter ein Loch in den Tank bohren. Dort wird 
 
 Ein Schalter kann entweder so installiert werden dass er geschlossen ist wenn er unter Wasser ist, oder so dass er geschlossen ist wenn er über Wasser ist. Dazu muss er einfach nur um 180° gedreht werden.
 
-Die [Controller-Software](Software) kann so konfiguriert werden, dass sie mehrere Schwimmschalter verwendet um automatisch den Füllstand des Tanks zu berechnen. Wie herum und auf welcher Höhe die Schalter eingebaut sind muss dazu richtig konfiguriert werden.
+Die [Controller-Software](Software) kann so konfiguriert werden, dass sie mehrere Schwimmschalter verwendet um automatisch den Füllstand des Tanks zu berechnen. Wie herum und auf welcher Höhe die Schalter eingebaut sind muss dazu richtig konfiguriert werden. Dazu dienen die Klassen "WaterLevel" und "FloatSwitch" in der oh-raspi Software.
