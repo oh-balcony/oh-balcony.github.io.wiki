@@ -1,6 +1,6 @@
-Eine Pumpe wird benötigt um Wasser aus dem [Tank](Wassertank) zu befördern und über Schläuche an die Pflanzen zu verteilen. (Zustätzlich können [Ventile] verwendet werden um den Fluss des Wassers zu steueren bzw. nur einzelne Zonen zu bewässern.)
+Eine Pumpe wird benötigt um Wasser aus dem [Tank](Wassertank) zu befördern und über Schläuche an die Pflanzen zu verteilen. Um mehrere Zonen unabhängig zu bewässern könnte man natürlich auch mehrere Pumpen verwenden. Dafür können aber auch [Ventile] verwendet werden um den Fluss des Wassers durch die Schläuche zu steuern.
 
-Ich habe ich für diese Pumpe entschieden:
+Ich habe mich für diese Pumpe entschieden:
 
 ## Niedervolt-Tauchpumpe Comet 1430.12.59 1200 l/h 11 m
 
