@@ -4,7 +4,9 @@ Wenn man nun mehrere Schwimmschalter im Tank auf unterschiedlichen Höhen instal
 
 Ich habe drei Schalter installiert: Einen am Boden das Tanks, einen fast ganz oben, und einen in der Mitte. So weiß ich ob der Tank leer ist (alle Schalter trocken), voll (alle Schalter nass) oder der Füllstand unter bzw. über 50% beträgt (nur unterster Schalter nass bzw. unterster und mittlerer Schalter nass).
 
-Schwimmschalter sind einfache Bauteile und günstig in unterschiedlichen Ausführungen zu kaufen. Ich habe Schwimmschalter für die horizontale Montage aus China bestellt:
+Das Prinzip eines Schwimmschalters ist denkbar einfach: Ein Teil des Schalters ist leichter als Wasser - wenn er also unter Wasser ist, hebt er sich und öffnet (bzw. schließt) den Schalter (je nach Einbauart).
+
+Sie sind günstig in unterschiedlichen Ausführungen zu erwerben. Ich habe Schwimmschalter für die horizontale Montage aus China bestellt:
 
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/float_switch_open.jpg">
 (Schalter offen)
