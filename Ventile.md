@@ -1,4 +1,4 @@
-Ventile können dazu dienen den Fluss von Wasser zu steuern. Dies ermöglicht - mit einer einzelnen Pumpe - mehrere Bewässerungszonen (ein oder mehrere Blumentöpfe bzw. Blumenbeete) unabhängig voneinander anzusprechen.
+Ventile können dazu dienen den Fluss von Wasser zu steuern. Dies ermöglicht - mit einer einzelnen [[Pumpe]] - mehrere Bewässerungszonen (ein oder mehrere Blumentöpfe bzw. Blumenbeete) unabhängig voneinander anzusprechen.
 
 Falls ein Wasseranschluss zur Verfügung steht, kann ein Ventil direkt an der Wasserleitung auch Wassertonne und Pumpe ersetzen. (Wir haben keinen Wasseranschluss am Balkon, deshalb haben wir keine Erfahrung mit so einem Setup.)
 
