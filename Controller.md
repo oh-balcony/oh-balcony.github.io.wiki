@@ -17,7 +17,7 @@ Preis:
 Nützliches Zubehör:
 * [T-Cobbler Breakout](https://www.adafruit.com/products/1754)
 * Breadboard
-* ADC-Chip (MCP3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html)
+* Analog-Digital-Wandler ADC-Chip (MCP3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html)
 * Relays zum Schalten der Pumpe und der Ventile
 
 ## Arduino/Genuino MKR1000
