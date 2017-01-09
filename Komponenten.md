@@ -14,7 +14,7 @@ Eine [[Pumpe]] kann Wasser aus dem Wassertank befördern und über Schläuche an
 
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/micro-drip.jpg">
 
-Sehr zu empfehlen ist das Gardena Micro-Drip System. Es ist leicht erweiterbar und die Schläuche (Verteilerrohr) und Tropfer (Reihentropfer bzw. Endtropfer) lassen sich im Baumarkt kaufen.
+Sehr zu empfehlen ist das Gardena Micro-Drip System. Es ist leicht erweiterbar und die Schläuche (Verteilerrohr) und Tropfer (Reihentropfer bzw. Endtropfer) lassen sich im Baumarkt kaufen oder z.B. über Amazon bestellen.
 
 ### [[Ventile]]
 
