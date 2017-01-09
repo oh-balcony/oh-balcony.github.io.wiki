@@ -8,7 +8,7 @@ Wir nennen unser Projekt und das entwickelte System zur Balkonbewässerung „Oh
 
 In diesem Wiki wollen wir unsere Arbeit und Erfahrungen beschreiben, damit jeder dieses System nachbauen kann.
 
-Das System und die entwickelte Software ist flexibel und erweiterbar und lässt sich somit nicht nur zur Bewässerung eines Balkons, sondern auch ganzer Gärten einsetzen. Theoretisch lassen sich unbegrenzt viele Wassertanks, Pumpen, Ventile, Schläuche und Auslässe hinzufügen.
+Das System und die entwickelte Software ist flexibel und erweiterbar und lässt sich somit nicht nur zur Bewässerung eines Balkons, sondern auch ganzer Gärten einsetzen. Theoretisch lassen sich unbegrenzt viele Wassertanks, Pumpen, Ventile, Feuchtigkeitssensoren, Schläuche und Auslässe hinzufügen.
 
 Derzeit ist das Wiki noch in Arbeit.
 
