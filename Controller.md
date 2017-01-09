@@ -8,8 +8,8 @@ Nachteile:
 * eventuell over-powered (CPU, RAM, HDMI, ...), daher höherer Stromverbrauch als Arduino bzw. ältere Raspberry Pi Modelle.
 * Raspi hat keine analogen Eingänge, man braucht einen Analog-Digital-Wandler. Siehe [Beschreibung](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/connecting-the-cobbler-to-a-mcp3008).
 
-
-* Preis: € 38,25 (inkl. Versand)
+Preis:
+* € 38,25 (inkl. Versand)
 * z.B. [bei Amazon](http://www.amazon.de/dp/B01CEFWQFA?smid=A3JWKAKR8XB7XF))
 
 Nützliches Zubehör:
@@ -17,6 +17,8 @@ Nützliches Zubehör:
 * Breadboard
 * ADC-Chip (MCP3008), z.B. [bei Conrad](https://www.conrad.at/de/datenerfassungs-ic-analog-digital-wandler-adc-microchip-technology-mcp3008-ip-extern-pdip-16-651456.html)
 * Relays zum Schalten der Pumpe und der Ventile
+
+
 
 ## Genuino MKR1000
 Genuino MKR1000 has been designed to offer a practical and cost effective solution for makers seeking to add WiFi connectivity to their projects with minimal previous experience in networking.
