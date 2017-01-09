@@ -4,7 +4,7 @@ Ich habe ich für diese Pumpe entschieden:
 
 ## Niedervolt-Tauchpumpe Comet 1430.12.59 1200 l/h 11 m
 
-Mit 1,1 bar Förderdruck und 1200 Liter/Stunde ist ausreichend stark für meinen Balkon und nicht allzu laut.
+Mit 1,1 bar Förderdruck und 1200 Liter/Stunde ist sie ausreichend stark für meinen Balkon und dabei nicht allzu laut.
 
 * Preis (Jänner 2017): 20,99 €
 * [bei Conrad](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-14301259-1200-lh-11-m-1435463.html)
