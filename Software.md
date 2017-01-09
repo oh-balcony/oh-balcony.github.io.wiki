@@ -11,4 +11,4 @@ Es kann entweder direkt auf dem gleichen Raspberry Pi, der als Controller fungie
 
 ## Web User Interface
 
-[oh-balcony-web](https://github.com/oh-balcony/oh-balcony-web) ist eine grafische Benutzeroberfläche um das gesamte System zu verwalten und zu konfigurieren. Es sollte gemeinsam mit dem Web-Service installiert werden.
+[oh-balcony-web](https://github.com/oh-balcony/oh-balcony-web) ist eine grafische Benutzeroberfläche um das gesamte System zu verwalten und zu konfigurieren. Es sollte gemeinsam mit dem Server installiert werden.
