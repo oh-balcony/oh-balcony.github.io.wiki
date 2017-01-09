@@ -4,7 +4,7 @@ Das "Gehirn" der Bewässerungsanlage ist ein Mikrocontroller-Board bzw. Mini-Com
 
 ### [[Wassertank]]
 
-Ein [[Wassertank]] (z.B. Regentonne, Kübel) ist nötig, falls kein Wasseranschluss am Balkon vorhanden ist. Ein [[Wasserstandssensor|Wasserstandssensoren]] kann eingesetzt werden um den Füllstand des Tanks zu überwachen. Falls gewünscht können auch mehrere Tanks verwendet werden.
+Ein [[Wassertank]] (z.B. Regentonne, Kübel) ist nötig, wenn kein Wasseranschluss am Balkon vorhanden ist. Ein [[Wasserstandssensor|Wasserstandssensoren]] kann eingesetzt werden um den Füllstand des Tanks zu überwachen. Falls gewünscht können auch mehrere Tanks verwendet werden.
 
 ### [[Pumpe]]
 
