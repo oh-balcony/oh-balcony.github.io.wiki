@@ -1,4 +1,6 @@
-Eine Pumpe wird benötigt um Wasser aus dem [Tank](Wassertank) zu befördern und über Schläuche an die Pflanzen zu verteilen. Um mehrere Zonen unabhängig zu bewässern könnte man natürlich auch mehrere Pumpen verwenden. Dafür können aber auch [[Ventile]] verwendet werden, die den Fluss des Wassers durch die Schläuche steuern.
+Eine Pumpe wird benötigt um Wasser aus dem [Tank](Wassertank) zu befördern und über Schläuche an die Pflanzen zu verteilen.
+
+Um mehrere Zonen (bzw. Töpfe) unabhängig zu bewässern könnte man natürlich mehrere Pumpen verwenden. Dafür kann aber auch nur eine Pumpe und zusätzlich [[Ventile]] verwendet werden, die den Fluss des Wassers durch die Schläuche steuern.
 
 Ich habe mich für diese Pumpe entschieden:
 
