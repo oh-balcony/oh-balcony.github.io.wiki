@@ -17,7 +17,7 @@ Zuerst habe ich die noch stärkere [Niedervolt-Tauchpumpe Comet 1104.92.59 1260 
 
 Geschalten wird die Pumpe mit einem Relais-Modul wie diesem hier:
 
-
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/relais.jpg">
 
 * Preis: 1,69 € bzw. 7,99 €
 * [bei AliExpress](https://aliexpress.com/item//32325541816.html)
