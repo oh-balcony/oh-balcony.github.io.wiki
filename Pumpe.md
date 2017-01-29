@@ -14,3 +14,11 @@ Mit 1,1 bar Förderdruck und theoretischen 1200 Liter/Stunde Födermenge ist sie
 * [bei Conrad](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-14301259-1200-lh-11-m-1435463.html)
 
 Zuerst habe ich die noch stärkere [Niedervolt-Tauchpumpe Comet 1104.92.59 1260 l/h 15 m](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-11049259-1260-lh-15-m-552372.html) getestet. Diese hat einen unglaublichen Lärm gemacht und ich habe sie daher sofort umgetauscht.
+
+Geschalten wird die Pumpe mit einem Relais-Modul wie diesem hier:
+
+
+
+* Preis: 1,69 € bzw. 7,99 €
+* [bei AliExpress](https://aliexpress.com/item//32325541816.html)
+* [bei Amazon](https://www.amazon.de/dp/B00X3VRMPY/)
