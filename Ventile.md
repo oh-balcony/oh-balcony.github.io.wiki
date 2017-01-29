@@ -10,3 +10,11 @@ Bei AliExpress habe ich ein Magnetventil (engl. solenoid valve) gefunden, das pe
 * [bei AliExpress](https://aliexpress.com/item//32600744015.html)
 
 Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können. Wird Spannung angelegt (12V) dann öffnet sich das Ventil und lässt Wasser durch. Sinnvollerweise muss natürlich wenn die Pumpe eingeschalten wird, zumindest auch eines der Ventile geöffnet werden.
+
+Geschalten werden die Ventile (so wie auch die Pumpe) mit einem Relais-Modul wie diesem hier:
+
+<img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/relais.jpg">
+
+* Preis: 1,69 € bzw. 7,99 €
+* [bei AliExpress](https://aliexpress.com/item//32325541816.html)
+* [bei Amazon](https://www.amazon.de/dp/B00X3VRMPY/)
