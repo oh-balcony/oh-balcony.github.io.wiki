@@ -7,7 +7,8 @@ Bei AliExpress habe ich ein Magnetventil (engl. solenoid valve) gefunden, das pe
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/valve.jpg">
 
 * Preis (Jänner 2017): 3,33 €
-* [bei AliExpress](https://aliexpress.com/item//32600744015.html)
+* [bei AliExpress (1)](https://aliexpress.com/item//32600744015.html)
+* [bei AliExpress (2)](https://aliexpress.com/item/Electric-Solenoid-Valve-for-Water-Purifier-Ionizer-Refrigerator-Normally-Closed-DC-12V-Y102/32696037594.html)
 
 Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können. Wird Spannung angelegt (12V) dann öffnet sich das Ventil und lässt Wasser durch. Sinnvollerweise muss natürlich wenn die Pumpe eingeschalten wird, zumindest auch eines der Ventile geöffnet werden.
 
