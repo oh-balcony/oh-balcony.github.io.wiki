@@ -12,7 +12,7 @@ Bei AliExpress habe ich ein Magnetventil (engl. solenoid valve) gefunden, das pe
 
 Ich verwende drei Stück davon um drei Bewässerungszonen einzeln ansteuern zu können. Wird Spannung angelegt (12V) dann öffnet sich das Ventil und lässt Wasser durch. Sinnvollerweise muss natürlich wenn die Pumpe eingeschalten wird, zumindest auch eines der Ventile geöffnet werden.
 
-Geschalten werden die Ventile (so wie auch die Pumpe) mit einem Relais-Modul wie diesem hier:
+Um die Ventile zu betreiben wird ein 12V Netzgerät benötigt. Wenn die Pumpe die gleiche Spannung benötigt, kann auch für Pumpe und Ventile das gleiche Netzgerät verwendet werden (vorausgesetzt es hat ausreichend Leistung - Ampere / Watt beachten!). Geschalten werden die Ventile (so wie auch die Pumpe) mit einem Relais-Modul wie diesem hier:
 
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/relais.jpg">
 
