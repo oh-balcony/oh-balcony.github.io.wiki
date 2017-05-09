@@ -15,7 +15,7 @@ Mit 1,1 bar Förderdruck und theoretischen 1200 Liter/Stunde Födermenge ist sie
 
 Zuerst habe ich die noch stärkere [Niedervolt-Tauchpumpe Comet 1104.92.59 1260 l/h 15 m](https://www.conrad.at/de/niedervolt-tauchpumpe-comet-11049259-1260-lh-15-m-552372.html) getestet. Diese hat einen unglaublichen Lärm gemacht und ich habe sie daher sofort umgetauscht.
 
-Um die Pumpe zu betreiben wird ein passendes Netzteil mit ausreichend Leistung benötigt (Ampere / Watt beachten!). Geschalten wird die Pumpe mit einem Relais-Modul wie diesem hier:
+Um die Pumpe zu betreiben wird ein passendes Netzteil mit ausreichend Leistung benötigt (Ampere / Watt beachten). Ein hochwertiges Netzteil mit einer Leistungsreserve ist zu empfehlen, da Pumpen beim Einschalten häufig einen höheren Einschaltstrom benötigen. Geschalten wird die Pumpe mit einem Relais-Modul wie diesem hier:
 
 <img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/relais.jpg">
 
