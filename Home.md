@@ -10,8 +10,6 @@ In diesem Wiki wollen wir unsere Arbeit und Erfahrungen beschreiben, damit jeder
 
 Das System und die entwickelte Software ist flexibel und erweiterbar und lässt sich somit nicht nur zur Bewässerung eines Balkons, sondern auch ganzer Gärten einsetzen. Es lassen sich unbegrenzt viele Wassertanks (mit Wasserstandsmessung), Pumpen, Ventile, Feuchtigkeitssensoren, Schläuche und Auslässe hinzufügen.
 
-Derzeit ist das Wiki noch in Arbeit.
-
 Folgende Einstiegsseiten sind vorhanden:
 * [[Komponenten]]
 * [[Software]]
