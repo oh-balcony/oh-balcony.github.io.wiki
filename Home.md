@@ -2,7 +2,7 @@ Willkommen bei _Oh, Balcony_!
 
 Wir, Oliver und Hermann, wollen die Pflanzen auf unseren Balkons automatisch bewässern. Dazu verwenden wir einen Raspberry Pi (Hermann) bzw. einen Arduino (Oliver).
 
-So eine automatische Balkonbewässerung ist nützlich, wenn man länger auf Urlaub fährt oder auch wenn man einfach faul ist und die Pflanzen nicht so häufig händisch gießen möchte.
+So eine automatische Balkonbewässerung ist nützlich, wenn man länger auf Urlaub fährt oder wenn man sich einfach das häufige händische Gießen sparen möchte.
 
 Wir nennen unser Projekt und das entwickelte System zur Balkonbewässerung „Oh, Balcony!“.
 
