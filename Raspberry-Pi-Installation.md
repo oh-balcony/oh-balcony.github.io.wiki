@@ -51,7 +51,7 @@ To check if IP address has been assigned:
 
 To solve Wifi connection problems I installed a cronjob which automatically reconnects the Wifi if the connection gets lost:
 
-Add the file `/home/pi/bin/wifi_rebooter.sh`:
+Create the file `/usr/local/bin/wifi-rebooter.sh`:
 
 ```
 #!/bin/bash
