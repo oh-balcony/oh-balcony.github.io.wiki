@@ -80,7 +80,7 @@ Make it executable:
 Add this line to `/etc/crontab`:
 
 ```
-*/5 *   * * *   root    /home/pi/bin/wifi_rebooter.sh
+*/5 *   * * *   root    /home/pi/bin/wifi_rebooter.sh 2>&1 | /usr/bin/logger -t wifi_rebooter
 ```
 
 Source: [Automatically Reconnecting WiFi on a RaspberryPi](http://alexba.in/blog/2015/01/14/automatically-reconnecting-wifi-on-a-raspberrypi/)
