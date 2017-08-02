@@ -46,3 +46,41 @@ Then:
 To check if IP address has been assigned:
 
     ifconfig wlan0
+
+### Automatically reconnect Wifi
+
+To solve Wifi connection problems I installed a cronjob which automatically reconnects the Wifi if the connection gets lost:
+
+Add the file `/home/pi/bin/wifi_rebooter.sh`:
+
+```
+#!/bin/bash
+
+# The IP for the server you wish to ping (10.0.0.5 is my router, 8.8.8.8 is a public Google DNS server)
+SERVER=10.0.0.5
+
+# Only send one ping, sending output to /dev/null
+ping -c1 ${SERVER} > /dev/null
+
+# If the return code from ping ($?) is not 0 (meaning there was an error)
+if [ "$?" != 0 ]
+then
+    echo "Restart the wireless interface"
+    ifdown --force wlan0
+    ifup wlan0
+fi
+```
+
+Make sure to replace the SERVER address with the IP address of your router or a public server (like the Google server 8.8.8.8).
+
+Make it executable:
+
+    chmod +x /home/pi/bin/wifi_rebooter.sh
+
+Add this line to `/etc/crontab`:
+
+```
+*/5 *   * * *   root    /home/pi/bin/wifi_rebooter.sh
+```
+
+Source: [Automatically Reconnecting WiFi on a RaspberryPi](http://alexba.in/blog/2015/01/14/automatically-reconnecting-wifi-on-a-raspberrypi/)
