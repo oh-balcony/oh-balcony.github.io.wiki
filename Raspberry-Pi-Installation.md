@@ -75,7 +75,7 @@ Make sure to replace the SERVER address with the IP address of your router or a 
 
 Make it executable:
 
-    chmod +x /home/pi/bin/wifi_rebooter.sh
+    sudo chmod +x /usr/local/bin/wifi-rebooter.sh
 
 Add this line to `/etc/crontab`:
 
