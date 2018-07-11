@@ -66,7 +66,11 @@ ping -c1 ${SERVER} > /dev/null
 if [ "$?" != 0 ]
 then
     echo "Restart the wireless interface"
-    ifdown --force wlan0
+
+    #ifdown --force wlan0
+    # note: for some reason the above will not stop wpa_supplicant, therefore:
+    wpa_action wlan0 stop                  
+
     ifup wlan0
 fi
 ```
