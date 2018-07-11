@@ -69,7 +69,7 @@ then
 
     #ifdown --force wlan0
     # note: for some reason the above will not stop wpa_supplicant, therefore:
-    wpa_action wlan0 stop                  
+    wpa_action wlan0 stop
 
     ifup wlan0
 fi
