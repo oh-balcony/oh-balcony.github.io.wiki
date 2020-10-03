@@ -29,6 +29,8 @@ Es stellt sich außerdem die Frage ob durch die Korrosion giftige Stoffe in die 
 
 Anders als die obigen Sensoren, funktioniert dieser kapazitiv und ist daher korrosionssicher. Ich habe 3 Stück bestellt und teste sie derzeit.
 
+Update: Nach 3 Jahren Verwendung funktionieren die meisten noch immer, zeigen aber schon leichte Abnützungserscheinungen. Den oberen Teil mit der Elektronik habe ich mit Epoxidharz überzogen, um ihn vor Wasser zu schützen. Im Winter lagere ich sie im Haus.
+
 * Preis (September 2016): 7,09 € (plus Versand)
 * [bei DFRobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1385)
 
