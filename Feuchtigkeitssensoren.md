@@ -34,6 +34,8 @@ Update: Nach 3 Jahren Verwendung funktionieren die meisten noch immer, zeigen ab
 * Preis (September 2016): 7,09 € (plus Versand)
 * [bei DFRobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1385)
 
+Weiteres Update: Inzwischen habe ich entdeckt, dass man beim gleichen Hersteller auch eine "Waterproof" Variante bestellen kann. Habe ich noch nicht gemacht, klingt aber sehr sinnvoll, wenn auch etwas teurer (Preis 2020: 14,90 $).
+
 ### Vegetronix VH-400
 
 <a href="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg"><img src="https://raw.githubusercontent.com/oh-balcony/oh-balcony.github.io/master/images/vegetronix-vh400-sensor.jpg"></a>
